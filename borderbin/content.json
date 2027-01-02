@@ -1,0 +1,3521 @@
+{
+ "version": "2027-01-02",
+ "languages": [
+  {
+   "code": "de",
+   "name": "Deutsch"
+  },
+  {
+   "code": "en",
+   "name": "English"
+  },
+  {
+   "code": "zh-TW",
+   "name": "繁體中文"
+  }
+ ],
+ "ui": {
+  "language": {
+   "de": "Sprache",
+   "en": "Language",
+   "zh-TW": "語言"
+  },
+  "local_time": {
+   "de": "Ortszeit",
+   "en": "local time",
+   "zh-TW": "當地時間"
+  },
+  "tab_bin": {
+   "de": "Tonne",
+   "en": "Bin",
+   "zh-TW": "分類"
+  },
+  "tab_truck": {
+   "de": "Müllwagen",
+   "en": "Truck",
+   "zh-TW": "垃圾車"
+  },
+  "tab_bags": {
+   "de": "Säcke",
+   "en": "Bags",
+   "zh-TW": "垃圾袋"
+  },
+  "tab_customs": {
+   "de": "Zoll",
+   "en": "Customs",
+   "zh-TW": "海關"
+  },
+  "bin_title": {
+   "de": "Welche Tonne?",
+   "en": "Which bin?",
+   "zh-TW": "怎麼丟？"
+  },
+  "item_placeholder": {
+   "de": "z. B. Bananenschale",
+   "en": "e.g. banana peel",
+   "zh-TW": "例如：香蕉皮"
+  },
+  "go": {
+   "de": "Los",
+   "en": "Go",
+   "zh-TW": "查詢"
+  },
+  "photo": {
+   "de": "Foto wählen (Erkennung simuliert)",
+   "en": "Choose photo (recognition simulated)",
+   "zh-TW": "選擇照片（模擬辨識）"
+  },
+  "unknown_item": {
+   "de": "„{q}“ kenne ich noch nicht. Im Zweifel die Leute am Recycling-Wagen fragen. Die sind erstaunlich geduldig.",
+   "en": "I don't know “{q}” yet. When in doubt, ask the crew at the recycling truck. They are surprisingly patient.",
+   "zh-TW": "還查不到「{q}」。不確定的話，可以問資源回收車的清潔隊員，他們很有耐心。"
+  },
+  "empty_hint": {
+   "de": "Tippe einen Gegenstand ein oder wähle oben einen. Falsch getrennt kostet NT$1.200 bis NT$6.000.",
+   "en": "Type an item or pick one above. Wrong sorting costs NT$1,200 to NT$6,000.",
+   "zh-TW": "輸入物品或點選上方範例。分類錯誤最高可罰新臺幣1,200至6,000元。"
+  },
+  "frequent": {
+   "de": "Häufig gefragt",
+   "en": "Frequently asked",
+   "zh-TW": "常見問題"
+  },
+  "fractions_in": {
+   "de": "Fraktionen in {city}",
+   "en": "Categories in {city}",
+   "zh-TW": "{city}的分類"
+  },
+  "how_in": {
+   "de": "So läuft es in {city}",
+   "en": "How it works in {city}",
+   "zh-TW": "{city}怎麼收"
+  },
+  "result_in": {
+   "de": "{cat} in {city}",
+   "en": "{cat} in {city}",
+   "zh-TW": "{city}：{cat}"
+  },
+  "tip": {
+   "de": "Tipp",
+   "en": "Tip",
+   "zh-TW": "小提醒"
+  },
+  "data_note": {
+   "de": "Stand Dezember 2026. Die Gegenstandsliste stammt vor allem aus Taipei. Einzelne Regeln können in anderen Städten abweichen.",
+   "en": "As of December 2026. The item list is mainly based on Taipei. Individual rules may differ in other cities.",
+   "zh-TW": "資料更新至2026年12月。物品清單主要依據臺北市規定，其他縣市可能不同。"
+  },
+  "pickup_days": {
+   "de": "Abholtage",
+   "en": "Pickup days",
+   "zh-TW": "收運日"
+  },
+  "kitchen_label": {
+   "de": "Küchenabfall",
+   "en": "Food waste",
+   "zh-TW": "廚餘"
+  },
+  "kitchen_extra": {
+   "de": "Rohes Fleisch, große Knochen und harte Muschelschalen gehören überall in den Restmüll.",
+   "en": "Raw meat, large bones and hard shells go to general waste everywhere.",
+   "zh-TW": "生肉、大骨頭和硬殼類在各縣市都要丟一般垃圾。"
+  },
+  "lifehack": {
+   "de": "Life Hack: Der Umwelt-Zweizwecksack. Erst Einkaufstüte an der Kasse, danach gültiger Spezial-Müllsack. Nur mit Einkauf, nicht als Packung.",
+   "en": "Life hack: the dual-use eco bag. A shopping bag at the checkout first, then a valid official garbage bag. Only with a purchase, not sold as a pack.",
+   "zh-TW": "小撇步：環保兩用袋。結帳時當購物袋，之後可當專用垃圾袋。只能隨購物購買，不單獨販售整包。"
+  },
+  "bag_fee": {
+   "de": "Restmüll nur im 專用垃圾袋 (ㄓㄨㄢ ㄩㄥˋ ㄌㄜˋ ㄙㄜˋ ㄉㄞˋ, Spezial-Müllsack). Gibt es in Supermärkten und Convenience Stores.",
+   "en": "General waste only in the official 專用垃圾袋 (fee-paid garbage bag). Sold in supermarkets and convenience stores.",
+   "zh-TW": "一般垃圾只能裝專用垃圾袋，超市和便利商店都買得到。"
+  },
+  "bag_nofee": {
+   "de": "Kein Gebührensack. Ein normaler, dichter Müllsack reicht.",
+   "en": "No fee-paid bag. A normal, sealed garbage bag is fine.",
+   "zh-TW": "不需要專用垃圾袋，一般綁緊的垃圾袋就可以。"
+  },
+  "bags_label": {
+   "de": "Säcke",
+   "en": "Bags",
+   "zh-TW": "垃圾袋"
+  },
+  "official": {
+   "de": "Offizielle Hilfe",
+   "en": "Official help",
+   "zh-TW": "官方查詢"
+  },
+  "loading": {
+   "de": "Lade die Haltepunkte für {city} …",
+   "en": "Loading stops for {city} …",
+   "zh-TW": "正在載入{city}的清運點……"
+  },
+  "load_error": {
+   "de": "Die Haltepunkte konnten nicht geladen werden.",
+   "en": "Stops could not be loaded.",
+   "zh-TW": "清運點載入失敗。"
+  },
+  "no_data_title": {
+   "de": "Haltepunkte folgen",
+   "en": "Stops coming soon",
+   "zh-TW": "清運點即將上線"
+  },
+  "no_data_text": {
+   "de": "Die Daten für {city} sind noch nicht in der App.",
+   "en": "Data for {city} is not in the app yet.",
+   "zh-TW": "{city}的資料尚未加入。"
+  },
+  "stops_count": {
+   "de": "{n} echte Haltepunkte · {city}",
+   "en": "{n} real stops · {city}",
+   "zh-TW": "{city}共{n}個清運點"
+  },
+  "where": {
+   "de": "Wo stehst du?",
+   "en": "Where are you?",
+   "zh-TW": "你在哪裡？"
+  },
+  "where_hint": {
+   "de": "Standort verwenden oder Straße mit Hausnummer eintippen. Halt antippen, die App merkt ihn sich.",
+   "en": "Use your location or type your street and house number. Tap a stop and the app remembers it.",
+   "zh-TW": "使用定位，或輸入路名與門牌。點選清運點，App會記住。"
+  },
+  "all_districts": {
+   "de": "Alle Bezirke",
+   "en": "All districts",
+   "zh-TW": "全部行政區"
+  },
+  "street_ph": {
+   "de": "Straße + Nr., z. B. 光明街100",
+   "en": "Street + no., e.g. 光明街100",
+   "zh-TW": "路名＋門牌，例如：光明街100"
+  },
+  "search": {
+   "de": "Suchen",
+   "en": "Search",
+   "zh-TW": "搜尋"
+  },
+  "hits": {
+   "de": "{n} Treffer",
+   "en": "{n} results",
+   "zh-TW": "{n}筆結果"
+  },
+  "first40": {
+   "de": ", die ersten 40",
+   "en": ", first 40 shown",
+   "zh-TW": "，顯示前40筆"
+  },
+  "street_tip": {
+   "de": "Tipp: Straße mit Hausnummer, z. B. 光明街100",
+   "en": "Tip: street with number, e.g. 光明街100",
+   "zh-TW": "提示：輸入路名加門牌，例如：光明街100"
+  },
+  "not_a_stop": {
+   "de": "Nr. {n} ist kein eigener Halt. Die nächsten Halte, sortiert nach Hausnummer:",
+   "en": "No. {n} is not a stop itself. Nearest stops by house number:",
+   "zh-TW": "{n}號不是清運點，以下是門牌最接近的清運點："
+  },
+  "stop_found": {
+   "de": "Halt bei Nr. {n} gefunden",
+   "en": "Stop at no. {n} found",
+   "zh-TW": "找到{n}號清運點"
+  },
+  "my_stop": {
+   "de": "Mein Halt",
+   "en": "My stop",
+   "zh-TW": "我的清運點"
+  },
+  "remind": {
+   "de": "Erinnerung 10 min vorher",
+   "en": "Reminder 10 min before",
+   "zh-TW": "提前10分鐘提醒"
+  },
+  "missed_btn": {
+   "de": "Wagen kam nicht",
+   "en": "Truck didn't come",
+   "zh-TW": "垃圾車沒來"
+  },
+  "change_stop": {
+   "de": "Anderen Halt wählen",
+   "en": "Choose another stop",
+   "zh-TW": "更換清運點"
+  },
+  "missed_radius": {
+   "de": "Verpasst? Weitere Halte im Umkreis von 300 m",
+   "en": "Missed it? Other stops within 300 m",
+   "zh-TW": "錯過了？300公尺內的其他清運點"
+  },
+  "missed_village": {
+   "de": "Verpasst? Halte im selben Viertel ({v})",
+   "en": "Missed it? Stops in the same neighbourhood ({v})",
+   "zh-TW": "錯過了？同里（{v}）的其他清運點"
+  },
+  "nothing_left": {
+   "de": "Heute kommt in der Nähe nichts mehr. Balkon it is.",
+   "en": "Nothing else nearby today. Balcony it is.",
+   "zh-TW": "今天附近已經沒有垃圾車了，只好先放陽台。"
+  },
+  "today_off": {
+   "de": "heute frei",
+   "en": "no pickup today",
+   "zh-TW": "今天不收"
+  },
+  "today_over": {
+   "de": "heute vorbei",
+   "en": "done for today",
+   "zh-TW": "今天已收完"
+  },
+  "in_min": {
+   "de": "in {n} min",
+   "en": "in {n} min",
+   "zh-TW": "{n}分鐘後"
+  },
+  "now_here": {
+   "de": "jetzt da",
+   "en": "here now",
+   "zh-TW": "現在到"
+  },
+  "varies": {
+   "de": " (heute; Zeit wechselt je Tag)",
+   "en": " (today; time varies by day)",
+   "zh-TW": "（今日時間，每天不同）"
+  },
+  "garbage": {
+   "de": "Restmüll",
+   "en": "General waste",
+   "zh-TW": "一般垃圾"
+  },
+  "recycling": {
+   "de": "Wertstoff",
+   "en": "Recycling",
+   "zh-TW": "資源回收"
+  },
+  "kitchen_short": {
+   "de": "Küche",
+   "en": "Food",
+   "zh-TW": "廚餘"
+  },
+  "route": {
+   "de": "Route",
+   "en": "Route",
+   "zh-TW": "路線"
+  },
+  "listen": {
+   "de": "hör auf „Für Elise“",
+   "en": "listen for “Für Elise”",
+   "zh-TW": "聽到〈給愛麗絲〉就出門"
+  },
+  "toast_remind": {
+   "de": "Push kommt 10 Minuten vor dem Halt. (Im Prototyp nur simuliert.)",
+   "en": "A push arrives 10 minutes before the stop. (Simulated in the prototype.)",
+   "zh-TW": "抵達前10分鐘會推播通知。（原型僅模擬）"
+  },
+  "toast_missed": {
+   "de": "Danke. Meldung gespeichert, Fahrplan wird geprüft. (Simuliert.)",
+   "en": "Thanks. Report saved, schedule will be checked. (Simulated.)",
+   "zh-TW": "謝謝回報，我們會檢查時刻表。（模擬）"
+  },
+  "customs_ph": {
+   "de": "z. B. Wurst, Alkohol",
+   "en": "e.g. sausage, alcohol",
+   "zh-TW": "例如：香腸、酒"
+  },
+  "check": {
+   "de": "Prüfen",
+   "en": "Check",
+   "zh-TW": "查詢"
+  },
+  "product_check": {
+   "de": "Produkt prüfen",
+   "en": "Check a product",
+   "zh-TW": "檢查商品"
+  },
+  "scan": {
+   "de": "Barcode fotografieren",
+   "en": "Photograph barcode",
+   "zh-TW": "拍攝條碼"
+  },
+  "scanning": {
+   "de": "Lese Barcode …",
+   "en": "Reading barcode …",
+   "zh-TW": "讀取條碼中……"
+  },
+  "ingredients_label": {
+   "de": "Oder Zutatenliste einfügen",
+   "en": "Or paste the ingredient list",
+   "zh-TW": "或貼上成分表"
+  },
+  "ingredients_ph": {
+   "de": "z. B. Schweinefleisch, Salz, Gewürze",
+   "en": "e.g. pork, salt, spices",
+   "zh-TW": "例如：豬肉、鹽、香料"
+  },
+  "check_ingredients": {
+   "de": "Zutaten prüfen",
+   "en": "Check ingredients",
+   "zh-TW": "檢查成分"
+  },
+  "example": {
+   "de": "Beispiel",
+   "en": "Example",
+   "zh-TW": "範例"
+  },
+  "light_r": {
+   "de": "Nein",
+   "en": "No",
+   "zh-TW": "禁止"
+  },
+  "light_y": {
+   "de": "Melden",
+   "en": "Declare",
+   "zh-TW": "申報"
+  },
+  "light_g": {
+   "de": "Darf mit",
+   "en": "Allowed",
+   "zh-TW": "可攜帶"
+  },
+  "forbidden": {
+   "de": "Verboten",
+   "en": "Forbidden",
+   "zh-TW": "禁止"
+  },
+  "check_word": {
+   "de": "Prüfen",
+   "en": "Check",
+   "zh-TW": "注意"
+  },
+  "found": {
+   "de": "gefunden",
+   "en": "found",
+   "zh-TW": "找到"
+  },
+  "none_found": {
+   "de": "Kein kritisches Wort gefunden. Das ist keine Freigabe. Lies die Packung selbst und melde im Zweifel.",
+   "en": "No critical word found. That is not a clearance. Read the pack yourself and declare if in doubt.",
+   "zh-TW": "沒有找到敏感字詞，但不代表可以攜帶。請自行確認包裝，不確定就申報。"
+  },
+  "wordsearch_note": {
+   "de": "Automatische Wortsuche. Sie ersetzt keine Zollauskunft.",
+   "en": "Automatic word search. It does not replace official customs advice.",
+   "zh-TW": "此為自動關鍵字比對，不能取代海關規定。"
+  },
+  "nothing_customs": {
+   "de": "Nichts gefunden. Im Zweifel: roter Ausgang und melden.",
+   "en": "Nothing found. When in doubt: red channel and declare.",
+   "zh-TW": "查無資料。不確定時請走紅線申報。"
+  },
+  "warn_pork": {
+   "de": "Schweinefleisch aus Ländern mit Schweinepest: NT$200.000 Strafe beim ersten Mal. Ausländer, die nicht sofort zahlen, werden abgewiesen. Die Wurstsemmel bleibt daheim.",
+   "en": "Pork from countries with African swine fever: NT$200,000 fine for the first offence. Foreigners who can't pay on the spot are refused entry. The sausage roll stays at home.",
+   "zh-TW": "攜帶非洲豬瘟發生國的豬肉製品入境：初犯罰新臺幣20萬元。外籍旅客若無法當場繳清，將被拒絕入境。"
+  },
+  "customs_note": {
+   "de": "Stand Januar 2027. Regeln ändern sich ohne Vorwarnung. Vor dem Flug die Seiten der Zollbehörden prüfen. Barcode-Erkennung läuft lokal, die Produktdatenbank kommt in Version 2.",
+   "en": "As of January 2027. Rules change without notice. Check customs authority websites before flying. Barcode recognition runs locally; the product database comes in version 2.",
+   "zh-TW": "資料更新至2027年1月，規定可能隨時變動，出發前請查詢海關官網。條碼辨識在本機進行，商品資料庫將於第2版加入。"
+  },
+  "barcode_found": {
+   "de": "Barcode erkannt: {code}. In der echten App holt die Nummer jetzt die Zutaten aus Open Food Facts. Hier im Prototyp: Zutaten unten einfügen.",
+   "en": "Barcode detected: {code}. In the real app this fetches ingredients from Open Food Facts. In the prototype: paste ingredients below.",
+   "zh-TW": "已辨識條碼：{code}。正式版會從 Open Food Facts 取得成分；原型請在下方貼上成分。"
+  },
+  "lib_fail": {
+   "de": "Die Barcode-Bibliothek konnte nicht geladen werden.",
+   "en": "The barcode library could not be loaded.",
+   "zh-TW": "條碼元件載入失敗。"
+  },
+  "no_barcode": {
+   "de": "Kein Barcode erkannt. Tipp: nah ran, gerade halten, gutes Licht.",
+   "en": "No barcode detected. Tip: get close, hold straight, good light.",
+   "zh-TW": "未偵測到條碼。請靠近、拿正、光線充足。"
+  },
+  "warning": {
+   "de": "WARNING",
+   "en": "WARNING",
+   "zh-TW": "警告"
+  },
+  "near_me": {
+   "de": "In deiner Nähe",
+   "en": "Near you",
+   "zh-TW": "附近的清運點"
+  },
+  "near_button": {
+   "de": "Halte in meiner Nähe zeigen",
+   "en": "Show stops near me",
+   "zh-TW": "顯示附近的清運點"
+  },
+  "loc_denied": {
+   "de": "Standort ist aus. Du kannst ihn in den Einstellungen einschalten oder oben suchen.",
+   "en": "Location is off. Turn it on in Settings or search above.",
+   "zh-TW": "定位已關閉。請到設定開啟，或在上方搜尋。"
+  },
+  "no_coords": {
+   "de": "{city} liefert keine Koordinaten, nur Adressen. Bitte oben nach deiner Straße suchen.",
+   "en": "{city} publishes addresses only, no coordinates. Please search for your street above.",
+   "zh-TW": "{city}只提供地址，沒有座標。請在上方搜尋路名。"
+  },
+  "far_away": {
+   "de": "Du bist {n} km vom nächsten Halt entfernt. Stimmt die Stadt oben rechts?",
+   "en": "The nearest stop is {n} km away. Is the city at the top right correct?",
+   "zh-TW": "最近的清運點在{n}公里外。右上角的縣市選對了嗎？"
+  },
+  "schedule_note": {
+   "de": "{n} Haltepunkte · {src} Fahrplan, kein Live-GPS.",
+   "en": "{n} stops · {src} timetable, no live GPS.",
+   "zh-TW": "共{n}個清運點 · 資料來源：{src} · 時刻表，非即時GPS。"
+  },
+  "until_then": {
+   "de": "Bis dahin",
+   "en": "Until then",
+   "zh-TW": "在那之前"
+  },
+  "in_hm": {
+   "de": "in {h} h {m} min",
+   "en": "in {h} h {m} min",
+   "zh-TW": "{h}小時{m}分鐘後"
+  },
+  "notif_title": {
+   "de": "Müllwagen in 10 Minuten",
+   "en": "Garbage truck in 10 minutes",
+   "zh-TW": "垃圾車10分鐘後到"
+  },
+  "notif_body": {
+   "de": "{place} · {time}. Hör auf „Für Elise“.",
+   "en": "{place} · {time}. Listen for “Für Elise”.",
+   "zh-TW": "{place} · {time}。注意聽〈給愛麗絲〉。"
+  },
+  "direction": {
+   "de": "Richtung",
+   "en": "Direction",
+   "zh-TW": "方向"
+  },
+  "scan_live": {
+   "de": "Barcode scannen",
+   "en": "Scan barcode",
+   "zh-TW": "掃描條碼"
+  },
+  "searching_product": {
+   "de": "Suche Produkt …",
+   "en": "Looking up product …",
+   "zh-TW": "查詢商品中…"
+  },
+  "sim_only": {
+   "de": "Scannen geht nur auf einem echten iPhone, nicht im Simulator.",
+   "en": "Scanning works on a real iPhone only, not in the simulator.",
+   "zh-TW": "掃描只能在實體iPhone上使用，模擬器不行。"
+  },
+  "off_lookup": {
+   "de": "Barcode {code} erkannt. Suche bei Open Food Facts …",
+   "en": "Barcode {code} found. Checking Open Food Facts …",
+   "zh-TW": "已辨識條碼{code}，正在查詢Open Food Facts…"
+  },
+  "off_loaded": {
+   "de": "{name}: Zutaten geladen.",
+   "en": "{name}: ingredients loaded.",
+   "zh-TW": "{name}：已載入成分。"
+  },
+  "off_noingr": {
+   "de": "{name}: keine Zutatenliste in der Datenbank. Bitte von der Packung abtippen.",
+   "en": "{name}: no ingredient list in the database. Please type it from the pack.",
+   "zh-TW": "{name}：資料庫沒有成分表，請依包裝手動輸入。"
+  },
+  "off_unknown": {
+   "de": "Barcode {code} ist in der Datenbank nicht bekannt. Bitte Zutaten abtippen.",
+   "en": "Barcode {code} is not in the database. Please type the ingredients.",
+   "zh-TW": "資料庫查無條碼{code}，請手動輸入成分。"
+  },
+  "off_offline": {
+   "de": "Keine Verbindung zu Open Food Facts. Bitte Zutaten abtippen.",
+   "en": "No connection to Open Food Facts. Please type the ingredients.",
+   "zh-TW": "無法連線到Open Food Facts，請手動輸入成分。"
+  },
+  "unknown_product": {
+   "de": "Unbekanntes Produkt",
+   "en": "Unknown product",
+   "zh-TW": "未知商品"
+  },
+  "what_allowed": {
+   "de": "Was darf mit?",
+   "en": "What can I bring?",
+   "zh-TW": "可以帶什麼？"
+  },
+  "customs_title": {
+   "de": "Zoll-Check",
+   "en": "Customs check",
+   "zh-TW": "海關檢查"
+  },
+  "customs_caution": {
+   "de": "Stand Januar 2027. Zollregeln ändern sich ohne Vorwarnung. Vor dem Flug die Seiten der Zollbehörden prüfen. Die Zutatenprüfung ist eine Wortsuche und ersetzt keine Zollauskunft.",
+   "en": "As of January 2027. Customs rules change without notice. Check the customs authorities' websites before you fly. The ingredient check is a word search and does not replace official advice.",
+   "zh-TW": "資料更新至2027年1月。海關規定可能隨時變動，出發前請查閱海關官網。成分檢查只是關鍵字比對，不能取代海關說明。"
+  },
+  "unknown_title": {
+   "de": "„{q}“ kenne ich noch nicht",
+   "en": "I don't know “{q}” yet",
+   "zh-TW": "還不認識「{q}」"
+  },
+  "unknown_desc": {
+   "de": "Im Zweifel die Leute am Recycling-Wagen fragen. Die sind erstaunlich geduldig.",
+   "en": "When in doubt, ask the crew at the recycling truck. They are surprisingly patient.",
+   "zh-TW": "不確定時，問資源回收車的清潔隊員，他們出乎意料地有耐心。"
+  },
+  "fine_note": {
+   "de": "Stand Dezember 2026. Falsch getrennt kostet NT$1.200 bis NT$6.000. Die Gegenstandsliste stammt vor allem aus Taipei. Regeln einzelner Gegenstände können in anderen Städten abweichen.",
+   "en": "As of December 2026. Wrong sorting costs NT$1,200 to NT$6,000. The item list is based mainly on Taipei. Rules for single items can differ in other cities.",
+   "zh-TW": "資料更新至2026年12月。分類錯誤罰新臺幣1,200至6,000元。物品清單主要依據臺北市，其他縣市個別物品可能不同。"
+  },
+  "ing_pork": {
+   "de": "Schweinefleisch",
+   "en": "Pork",
+   "zh-TW": "豬肉"
+  },
+  "ing_meat": {
+   "de": "Fleisch",
+   "en": "Meat",
+   "zh-TW": "肉類"
+  },
+  "ing_gelatin": {
+   "de": "Gelatine (oft vom Schwein)",
+   "en": "Gelatine (often pork)",
+   "zh-TW": "明膠（常來自豬）"
+  },
+  "ing_milk": {
+   "de": "Milchbestandteil",
+   "en": "Dairy ingredient",
+   "zh-TW": "乳製成分"
+  },
+  "about_title": {
+   "de": "Info & Datenquellen",
+   "en": "About & data sources",
+   "zh-TW": "關於與資料來源"
+  },
+  "about_intro": {
+   "de": "Border & Bin hilft beim Mülltrennen und beim Zoll in Taiwan. Eine private App, keine Behörde.",
+   "en": "Border & Bin helps with waste sorting and customs in Taiwan. A private app, not a government service.",
+   "zh-TW": "Border & Bin協助你在臺灣做好垃圾分類與入境海關準備。本App為個人開發，非政府服務。"
+  },
+  "sources_head": {
+   "de": "Datenquellen",
+   "en": "Data sources",
+   "zh-TW": "資料來源"
+  },
+  "src_trucks": {
+   "de": "Müllwagen-Fahrpläne: Umweltschutzbehörden von Taipei, New Taipei und Taichung. Lizenz: Open Government Data License Taiwan, Version 1.0.",
+   "en": "Garbage truck timetables: Departments of Environmental Protection of Taipei, New Taipei and Taichung. Licence: Open Government Data License Taiwan, version 1.0.",
+   "zh-TW": "垃圾車時刻表：臺北市、新北市、臺中市政府環境保護局。授權：政府資料開放授權條款－第1版。"
+  },
+  "src_rules": {
+   "de": "Trennregeln: offizielle Vorgaben der Städte, Stand Dezember 2026. Die App vereinfacht. Im Zweifel gilt die Stadt.",
+   "en": "Sorting rules: official city guidance, as of December 2026. The app simplifies. When in doubt, the city's rules apply.",
+   "zh-TW": "分類規則：各縣市官方規定，資料更新至2026年12月。本App為簡化說明，如有疑義以各縣市公告為準。"
+  },
+  "src_off": {
+   "de": "Produktdaten beim Barcode-Scan: Open Food Facts, Lizenz ODbL. © Open Food Facts contributors.",
+   "en": "Product data for barcode scans: Open Food Facts, licence ODbL. © Open Food Facts contributors.",
+   "zh-TW": "條碼商品資料：Open Food Facts，授權ODbL。© Open Food Facts contributors。"
+  },
+  "src_customs": {
+   "de": "Zollregeln: Zollverwaltung Taiwan, Landwirtschaftsministerium Taiwan, Europäische Union, Zoll und Agrarministerium Japan, Stand Januar 2027.",
+   "en": "Customs rules: Customs Administration Taiwan, Ministry of Agriculture Taiwan, European Union, Japan Customs and Ministry of Agriculture Japan, as of January 2027.",
+   "zh-TW": "海關規定：財政部關務署、農業部、歐盟、日本海關、日本農林水產省，資料更新至2027年1月。"
+  },
+  "privacy_head": {
+   "de": "Datenschutz",
+   "en": "Privacy",
+   "zh-TW": "隱私"
+  },
+  "privacy_short": {
+   "de": "Die App sammelt keine Daten. Standort und Kamera bleiben auf deinem iPhone. Beim Barcode-Scan geht nur die Barcode-Nummer an Open Food Facts. Es gibt kein Konto, keine Werbung und kein Tracking.",
+   "en": "The app collects no data. Location and camera stay on your iPhone. A barcode scan sends only the barcode number to Open Food Facts. No account, no ads, no tracking.",
+   "zh-TW": "本App不蒐集任何資料。定位與相機只在你的iPhone上使用。掃描條碼時，只會將條碼號碼傳送給Open Food Facts。無帳號、無廣告、無追蹤。"
+  },
+  "privacy_full": {
+   "de": "Vollständige Datenschutzerklärung",
+   "en": "Full privacy policy",
+   "zh-TW": "完整隱私權政策"
+  },
+  "contact_head": {
+   "de": "Kontakt",
+   "en": "Contact",
+   "zh-TW": "聯絡"
+  },
+  "disclaimer": {
+   "de": "Alle Angaben ohne Gewähr. Die App ersetzt keine Auskunft von Zoll oder Stadtverwaltung.",
+   "en": "No guarantee for any information. The app does not replace advice from customs or the city.",
+   "zh-TW": "所有資訊僅供參考，不能取代海關或市政府的正式說明。"
+  },
+  "version": {
+   "de": "Version",
+   "en": "Version",
+   "zh-TW": "版本"
+  },
+  "done": {
+   "de": "Fertig",
+   "en": "Done",
+   "zh-TW": "完成"
+  },
+  "sources_short": {
+   "de": "Quellen: Umweltschutzbehörden Taipei, New Taipei, Taichung (Open Government Data License Taiwan 1.0) · Open Food Facts (ODbL) · Barcode: ZXing (Apache 2.0).",
+   "en": "Sources: Departments of Environmental Protection Taipei, New Taipei, Taichung (Open Government Data License Taiwan 1.0) · Open Food Facts (ODbL) · Barcode: ZXing (Apache 2.0).",
+   "zh-TW": "來源：臺北市、新北市、臺中市政府環境保護局（政府資料開放授權條款－第1版）· Open Food Facts（ODbL）· 條碼：ZXing（Apache 2.0）。"
+  },
+  "tab_bags_title": {
+   "de": "Säcke & Abholung",
+   "en": "Bags & pickup",
+   "zh-TW": "垃圾袋與收運"
+  },
+  "fractions_head": {
+   "de": "Fraktionen",
+   "en": "Categories",
+   "zh-TW": "分類"
+  },
+  "your_address": {
+   "de": "Dein Standort: {a}",
+   "en": "Your location: {a}",
+   "zh-TW": "你的位置：{a}"
+  },
+  "use_location": {
+   "de": "📍 Meinen Standort verwenden",
+   "en": "📍 Use my location",
+   "zh-TW": "📍 使用我的位置"
+  },
+  "locating": {
+   "de": "Suche deinen Standort … (bis 12 s, für mehr Genauigkeit)",
+   "en": "Finding your location … (up to 12 s for better accuracy)",
+   "zh-TW": "定位中…（最多12秒，以提高精確度）"
+  },
+  "loc_error": {
+   "de": "Standort nicht verfügbar. Bitte Ortung erlauben oder Straße eintippen.",
+   "en": "Location unavailable. Please allow location access or type your street.",
+   "zh-TW": "無法取得位置。請允許定位，或輸入路名。"
+  },
+  "near_results": {
+   "de": "Halte in deiner Nähe",
+   "en": "Stops near you",
+   "zh-TW": "你附近的清運點"
+  },
+  "no_coords_web": {
+   "de": "{city} liefert keine Koordinaten. In der iPhone-App wird dein Standort in eine Adresse umgewandelt. Hier bitte Straße eintippen.",
+   "en": "{city} has no coordinates. The iPhone app turns your location into an address. Here, please type your street.",
+   "zh-TW": "{city}沒有提供座標。iPhone App會把你的位置轉成地址；網頁版請輸入路名。"
+  },
+  "relocate": {
+   "de": "Erneut orten",
+   "en": "Locate again",
+   "zh-TW": "重新定位"
+  },
+  "back": {
+   "de": "Zurück",
+   "en": "Back",
+   "zh-TW": "返回"
+  },
+  "located": {
+   "de": "Standort gefunden",
+   "en": "Location found",
+   "zh-TW": "已定位"
+  },
+  "accuracy": {
+   "de": "Genauigkeit ±{n} m",
+   "en": "Accuracy ±{n} m",
+   "zh-TW": "精確度 ±{n} 公尺"
+  },
+  "map_hint": {
+   "de": "Punkt auf der Karte antippen, um den Halt zu wählen.",
+   "en": "Tap a point on the map to choose that stop.",
+   "zh-TW": "點選地圖上的點即可選擇清運點。"
+  },
+  "radar_hint": {
+   "de": "Umgebung, 100-m-Ringe. Punkt antippen zum Wählen.",
+   "en": "Surroundings, 100 m rings. Tap a dot to choose.",
+   "zh-TW": "周邊範圍，每圈100公尺。點選圓點即可選擇。"
+  },
+  "viewer_noloc": {
+   "de": "In der Claude-Vorschau ist Standort gesperrt. In der iPhone-App und auf der eigenen Website funktioniert es. Bitte Straße eintippen.",
+   "en": "Location is blocked in the Claude preview. It works in the iPhone app and on the website. Please type your street.",
+   "zh-TW": "Claude預覽畫面無法使用定位，iPhone App與官網可以。請輸入路名。"
+  },
+  "you_here": {
+   "de": "Du",
+   "en": "You",
+   "zh-TW": "你"
+  },
+  "light_u": {
+   "de": "Nicht sicher",
+   "en": "Not sure",
+   "zh-TW": "無法確定"
+  },
+  "destination": {
+   "de": "Wohin fliegst du?",
+   "en": "Where are you flying?",
+   "zh-TW": "你要飛去哪裡？"
+  },
+  "locked": {
+   "de": "Gesperrt",
+   "en": "Locked",
+   "zh-TW": "未解鎖"
+  },
+  "source": {
+   "de": "Quelle",
+   "en": "Source",
+   "zh-TW": "資料來源"
+  },
+  "checked_on": {
+   "de": "geprüft {d}",
+   "en": "checked {d}",
+   "zh-TW": "查核日期 {d}"
+  },
+  "unchecked": {
+   "de": "Noch ohne amtliche Quelle",
+   "en": "No official source yet",
+   "zh-TW": "尚無官方來源"
+  },
+  "authority": {
+   "de": "Offizielle Zollseite öffnen",
+   "en": "Open the official customs site",
+   "zh-TW": "開啟海關官網"
+  },
+  "buy_title": {
+   "de": "Alle Reiseziele",
+   "en": "All destinations",
+   "zh-TW": "全部目的地"
+  },
+  "buy_text": {
+   "de": "Einmal zahlen, alle Reiseziele nutzen. Auch die, die später dazukommen. Taiwan und die Mülltrennung bleiben gratis.",
+   "en": "Pay once, use every destination. Including the ones added later. Taiwan and waste sorting stay free.",
+   "zh-TW": "一次付費，解鎖所有目的地，包含日後新增的。臺灣與垃圾分類永久免費。"
+  },
+  "buy_btn": {
+   "de": "Freischalten für {p}",
+   "en": "Unlock for {p}",
+   "zh-TW": "以{p}解鎖"
+  },
+  "buy_restore": {
+   "de": "Käufe wiederherstellen",
+   "en": "Restore purchases",
+   "zh-TW": "恢復購買"
+  },
+  "buy_loading": {
+   "de": "Lade Preis …",
+   "en": "Loading price …",
+   "zh-TW": "載入價格中…"
+  },
+  "buy_unavailable": {
+   "de": "Der App Store antwortet nicht. Bitte später noch einmal versuchen.",
+   "en": "The App Store is not responding. Please try again later.",
+   "zh-TW": "無法連線到App Store，請稍後再試。"
+  },
+  "buy_pending": {
+   "de": "Der Kauf wartet noch auf Freigabe.",
+   "en": "The purchase is waiting for approval.",
+   "zh-TW": "購買等待核准中。"
+  },
+  "buy_failed": {
+   "de": "Der Kauf hat nicht geklappt. Es wurde nichts freigeschaltet.",
+   "en": "The purchase did not go through. Nothing was unlocked.",
+   "zh-TW": "購買未完成，尚未解鎖。"
+  },
+  "buy_none": {
+   "de": "Kein früherer Kauf gefunden.",
+   "en": "No earlier purchase found.",
+   "zh-TW": "找不到先前的購買紀錄。"
+  },
+  "once": {
+   "de": "Einmaliger Kauf, kein Abo.",
+   "en": "One-time purchase, no subscription.",
+   "zh-TW": "一次性購買，非訂閱。"
+  }
+ },
+ "categories": {
+  "G": {
+   "name": {
+    "de": "Restmüll",
+    "en": "General waste",
+    "zh-TW": "一般垃圾"
+   },
+   "zh": "一般垃圾",
+   "zy": "ㄧ ㄅㄢ ㄌㄜˋ ㄙㄜˋ",
+   "color": "#5b5e66",
+   "how_fee": {
+    "de": "In den offiziellen Spezial-Müllsack. Ohne Sack nimmt der Wagen nichts.",
+    "en": "Into the official fee-paid bag. Without it the truck takes nothing.",
+    "zh-TW": "裝進專用垃圾袋，沒用專用袋垃圾車不收。"
+   },
+   "how": {
+    "de": "In einen normalen, gut verschlossenen Müllsack an den Müllwagen. Einen Gebührensack gibt es hier nicht.",
+    "en": "In a normal, well-tied bag to the garbage truck. No fee-paid bag here.",
+    "zh-TW": "用一般垃圾袋綁緊交給垃圾車，這裡不需要專用袋。"
+   }
+  },
+  "R": {
+   "name": {
+    "de": "Wertstoff",
+    "en": "Recycling",
+    "zh-TW": "資源回收"
+   },
+   "zh": "資源回收",
+   "zy": "ㄗ ㄩㄢˊ ㄏㄨㄟˊ ㄕㄡ",
+   "color": "#1f7a5a",
+   "how": {
+    "de": "Gespült, in beliebigem Sack an den Recycling-Wagen. Kostet nichts.",
+    "en": "Rinsed, in any bag, to the recycling truck. Free.",
+    "zh-TW": "沖洗乾淨，用任何袋子交給資源回收車，免費。"
+   },
+   "how_fee": null
+  },
+  "K": {
+   "name": {
+    "de": "Küchenabfall",
+    "en": "Food waste",
+    "zh-TW": "廚餘"
+   },
+   "zh": "廚餘",
+   "zy": "ㄔㄨˊ ㄩˊ",
+   "color": "#6f9a1c",
+   "how": null,
+   "how_fee": null
+  },
+  "Kr": {
+   "name": {
+    "de": "Küchenabfall roh",
+    "en": "Food waste, raw",
+    "zh-TW": "生廚餘"
+   },
+   "zh": "生廚餘",
+   "zy": "ㄕㄥ ㄔㄨˊ ㄩˊ",
+   "color": "#6f9a1c",
+   "how": {
+    "de": "Rohe Obst- und Gemüsereste, Schalen, Tee, Kaffeesatz. Eigener Beutel, in den Behälter für rohen Küchenabfall.",
+    "en": "Raw fruit and vegetable scraps, peels, tea, coffee grounds. Own bag, into the raw food waste bin.",
+    "zh-TW": "果皮、菜葉、茶葉渣、咖啡渣等，另外裝袋倒入生廚餘桶。"
+   },
+   "how_fee": null
+  },
+  "Kc": {
+   "name": {
+    "de": "Küchenabfall gekocht",
+    "en": "Food waste, cooked",
+    "zh-TW": "熟廚餘"
+   },
+   "zh": "熟廚餘",
+   "zy": "ㄕㄡˊ ㄔㄨˊ ㄩˊ",
+   "color": "#c0641f",
+   "how": {
+    "de": "Gekochte Reste, Reis, Nudeln, abgelaufene Lebensmittel. Getrennt von roh abgeben, gut abtropfen lassen.",
+    "en": "Cooked leftovers, rice, noodles, expired food. Separate from raw, drain well.",
+    "zh-TW": "剩菜剩飯、麵條、過期食品，與生廚餘分開並瀝乾。"
+   },
+   "how_fee": null
+  },
+  "B": {
+   "name": {
+    "de": "Sperrmüll",
+    "en": "Bulky waste",
+    "zh-TW": "巨大垃圾"
+   },
+   "zh": "巨大垃圾",
+   "zy": "ㄐㄩˋ ㄉㄚˋ ㄌㄜˋ ㄙㄜˋ",
+   "color": "#b07a00",
+   "how": {
+    "de": "Möglichst zerlegen. Dann beim Clean-Team (清潔隊, ㄑㄧㄥ ㄐㄧㄝˊ ㄉㄨㄟˋ) deines Bezirks einen Termin ausmachen. Für Haushalte meist kostenlos.",
+    "en": "Take it apart if possible. Then book a pickup with your district clean-up team (清潔隊). Usually free for households.",
+    "zh-TW": "盡量拆解後，向所在區清潔隊預約清運，家戶通常免費。"
+   },
+   "how_fee": null
+  }
+ },
+ "cities": {
+  "taipei": {
+   "name": {
+    "de": "Taipei",
+    "en": "Taipei",
+    "zh-TW": "臺北市"
+   },
+   "zh": "臺北市",
+   "zy": "ㄊㄞˊ ㄅㄟˇ ㄕˋ",
+   "split": false,
+   "fee": true,
+   "egg": false,
+   "stops": "stops_taipei",
+   "off": {
+    "de": "Mittwoch und Sonntag kein Müllwagen. Sonntags gibt es 30 Annahmestellen mit festen Zeiten.",
+    "en": "No truck on Wednesday and Sunday. On Sundays there are 30 drop-off points with fixed times.",
+    "zh-TW": "每週三、日停收。週日有30處限時垃圾收受點。"
+   },
+   "kn": {
+    "de": "Seit 2026 roh und gekocht gemeinsam in den Küchenabfall-Behälter. Gut abtropfen lassen.",
+    "en": "Since 2026 raw and cooked together in the food waste bin. Drain well.",
+    "zh-TW": "2026年起生熟廚餘不分，瀝乾後倒入同一個廚餘桶。"
+   },
+   "app": {
+    "de": "Suche 回收一點通 der Umweltbehörde",
+    "en": "Search tool 回收一點通 of the environmental bureau",
+    "zh-TW": "環保局「回收一點通」"
+   },
+   "src": {
+    "de": "Datensatz „臺北市垃圾車點位路線資訊“ der Umweltbehörde Taipei. Abholtage pauschal Mo, Di, Do, Fr, Sa.",
+    "en": "Dataset “臺北市垃圾車點位路線資訊” of the Taipei environmental bureau. Pickup days assumed Mon, Tue, Thu, Fri, Sat.",
+    "zh-TW": "資料來源：臺北市環保局「臺北市垃圾車點位路線資訊」，收運日以週一、二、四、五、六計。"
+   }
+  },
+  "newTaipei": {
+   "name": {
+    "de": "New Taipei",
+    "en": "New Taipei",
+    "zh-TW": "新北市"
+   },
+   "zh": "新北市",
+   "zy": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ",
+   "split": false,
+   "fee": true,
+   "egg": false,
+   "stops": "stops_newTaipei",
+   "off": {
+    "de": "Mittwoch und Sonntag kein Müllwagen. Sonntags gibt es 22 feste Sammelpunkte.",
+    "en": "No truck on Wednesday and Sunday. On Sundays there are 22 fixed collection points.",
+    "zh-TW": "每週三、日停收。週日有22處定點收運。"
+   },
+   "kn": {
+    "de": "Seit 2026 roh und gekocht gemeinsam in den Küchenabfall-Behälter. Gut abtropfen lassen.",
+    "en": "Since 2026 raw and cooked together in the food waste bin. Drain well.",
+    "zh-TW": "2026年起生熟廚餘不分，瀝乾後倒入同一個廚餘桶。"
+   },
+   "app": {
+    "de": "Website 新北樂圾車",
+    "en": "Website 新北樂圾車",
+    "zh-TW": "「新北樂圾車」網站"
+   },
+   "src": {
+    "de": "Datensatz „新北市垃圾車路線“ der Umweltbehörde New Taipei, täglich aktualisiert. Abholtage pro Halt.",
+    "en": "Dataset “新北市垃圾車路線” of the New Taipei environmental bureau, updated daily. Pickup days per stop.",
+    "zh-TW": "資料來源：新北市環保局「新北市垃圾車路線」，每日更新，收運日依各清運點。"
+   }
+  },
+  "taoyuan": {
+   "name": {
+    "de": "Taoyuan",
+    "en": "Taoyuan",
+    "zh-TW": "桃園市"
+   },
+   "zh": "桃園市",
+   "zy": "ㄊㄠˊ ㄩㄢˊ ㄕˋ",
+   "split": true,
+   "fee": false,
+   "egg": false,
+   "stops": null,
+   "off": {
+    "de": "Sonntag kein Müllwagen.",
+    "en": "No truck on Sunday.",
+    "zh-TW": "每週日停收。"
+   },
+   "kn": {
+    "de": "Taoyuan verwertet allen Küchenabfall im Biogas-Zentrum. Ob du roh und gekocht trennen musst, ist nicht eindeutig. Trennen schadet nie, im Zweifel beim Wagen fragen.",
+    "en": "Taoyuan processes all food waste at its biogas centre. Whether you must split raw and cooked is unclear. Splitting never hurts; ask at the truck if unsure.",
+    "zh-TW": "桃園家戶廚餘統一送生質能中心處理，是否需分生熟請以清潔隊說明為準，分開丟最保險。"
+   },
+   "app": {
+    "de": "App 桃園垃圾車",
+    "en": "App 桃園垃圾車",
+    "zh-TW": "「桃園垃圾車」App"
+   },
+   "src": {
+    "de": "",
+    "en": "",
+    "zh-TW": ""
+   }
+  },
+  "taichung": {
+   "name": {
+    "de": "Taichung",
+    "en": "Taichung",
+    "zh-TW": "臺中市"
+   },
+   "zh": "臺中市",
+   "zy": "ㄊㄞˊ ㄓㄨㄥ ㄕˋ",
+   "split": true,
+   "fee": false,
+   "egg": true,
+   "stops": "stops_taichung",
+   "off": {
+    "de": "Abholtage laut Fahrplan deiner Route. An Feiertagen oft nur feste Sammelpunkte statt Straßenabholung.",
+    "en": "Pickup days per your route's schedule. On holidays often only fixed collection points instead of street pickup.",
+    "zh-TW": "收運日依路線時刻表；國定假日常改為定時定點收運。"
+   },
+   "kn": {
+    "de": "Roh und gekocht strikt getrennt. Rohes geht ins Biogas-Kraftwerk, Gekochtes in den Kompost. Wer nicht trennt, riskiert NT$1.200 bis NT$6.000.",
+    "en": "Raw and cooked strictly separate. Raw goes to the biogas plant, cooked to compost. Not separating risks NT$1,200 to NT$6,000.",
+    "zh-TW": "生熟廚餘必須分開：生廚餘送生質能發電，熟廚餘做堆肥。未分類最高可罰1,200至6,000元。"
+   },
+   "app": {
+    "de": "App 台中垃圾清運大車隊",
+    "en": "App 台中垃圾清運大車隊",
+    "zh-TW": "「台中垃圾清運大車隊」App"
+   },
+   "src": {
+    "de": "Datensatz „臺中市定時定點垃圾收運地點“ der Umweltbehörde Taichung. Ohne Koordinaten, Zeiten pro Wochentag.",
+    "en": "Dataset “臺中市定時定點垃圾收運地點” of the Taichung environmental bureau. No coordinates, times per weekday.",
+    "zh-TW": "資料來源：臺中市環保局「臺中市定時定點垃圾收運地點」，無經緯度，時間依星期而定。"
+   }
+  },
+  "tainan": {
+   "name": {
+    "de": "Tainan",
+    "en": "Tainan",
+    "zh-TW": "臺南市"
+   },
+   "zh": "臺南市",
+   "zy": "ㄊㄞˊ ㄋㄢˊ ㄕˋ",
+   "split": true,
+   "fee": false,
+   "egg": false,
+   "stops": null,
+   "off": {
+    "de": "Abholtage je nach Route verschieden, oft Mo, Di, Do, Sa. An Feiertagen stoppen manche Bezirke.",
+    "en": "Pickup days differ by route, often Mon, Tue, Thu, Sat. Some districts stop on holidays.",
+    "zh-TW": "收運日依路線不同，常見為週一、二、四、六；部分行政區國定假日停收。"
+   },
+   "kn": {
+    "de": "Roh und gekocht getrennt. Rohes wird kompostiert, Gekochtes geht in die Schnellfermentation.",
+    "en": "Raw and cooked separate. Raw is composted, cooked goes to rapid fermentation.",
+    "zh-TW": "生熟分開：生廚餘做堆肥，熟廚餘送高速發酵廠。"
+   },
+   "app": {
+    "de": "App 臺南環保通",
+    "en": "App 臺南環保通",
+    "zh-TW": "「臺南環保通」App"
+   },
+   "src": {
+    "de": "",
+    "en": "",
+    "zh-TW": ""
+   }
+  },
+  "kaohsiung": {
+   "name": {
+    "de": "Kaohsiung",
+    "en": "Kaohsiung",
+    "zh-TW": "高雄市"
+   },
+   "zh": "高雄市",
+   "zy": "ㄍㄠ ㄒㄩㄥˊ ㄕˋ",
+   "split": true,
+   "fee": false,
+   "egg": false,
+   "stops": null,
+   "off": {
+    "de": "Sonntag kein Müllwagen.",
+    "en": "No truck on Sunday.",
+    "zh-TW": "每週日停收。"
+   },
+   "kn": {
+    "de": "Roh und gekocht getrennt, weil die Anlagen darauf ausgelegt sind.",
+    "en": "Raw and cooked separate, because the plants are built for it.",
+    "zh-TW": "生熟廚餘分開回收。"
+   },
+   "app": {
+    "de": "App 清潔資訊即時查詢",
+    "en": "App 清潔資訊即時查詢",
+    "zh-TW": "「清潔資訊即時查詢」App"
+   },
+   "src": {
+    "de": "",
+    "en": "",
+    "zh-TW": ""
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "banana_peel",
+   "cat": "K",
+   "name": {
+    "de": "Bananenschale",
+    "en": "Banana peel",
+    "zh-TW": "香蕉皮"
+   },
+   "kw": {
+    "de": "banane schale obst",
+    "en": "banana peel fruit",
+    "zh-TW": "香蕉 果皮 水果"
+   }
+  },
+  {
+   "id": "fruit_scraps",
+   "cat": "K",
+   "name": {
+    "de": "Obstreste",
+    "en": "Fruit scraps",
+    "zh-TW": "果皮果核"
+   },
+   "kw": {
+    "de": "apfel obst kerngehäuse",
+    "en": "apple fruit core",
+    "zh-TW": "水果 蘋果 果核 果皮"
+   }
+  },
+  {
+   "id": "veg_scraps",
+   "cat": "K",
+   "name": {
+    "de": "Gemüsereste",
+    "en": "Vegetable scraps",
+    "zh-TW": "菜葉菜渣"
+   },
+   "kw": {
+    "de": "gemüse salat zwiebel",
+    "en": "vegetable salad onion",
+    "zh-TW": "蔬菜 菜葉 洋蔥 菜渣"
+   }
+  },
+  {
+   "id": "tea_leaves",
+   "cat": "K",
+   "name": {
+    "de": "Teeblätter",
+    "en": "Tea leaves",
+    "zh-TW": "茶葉渣"
+   },
+   "kw": {
+    "de": "tee teeblätter",
+    "en": "tea leaves",
+    "zh-TW": "茶葉 茶渣"
+   }
+  },
+  {
+   "id": "coffee_grounds",
+   "cat": "K",
+   "name": {
+    "de": "Kaffeesatz",
+    "en": "Coffee grounds",
+    "zh-TW": "咖啡渣"
+   },
+   "kw": {
+    "de": "kaffee",
+    "en": "coffee grounds",
+    "zh-TW": "咖啡 咖啡渣"
+   }
+  },
+  {
+   "id": "eggshells",
+   "cat": "K",
+   "name": {
+    "de": "Eierschalen",
+    "en": "Eggshells",
+    "zh-TW": "蛋殼"
+   },
+   "kw": {
+    "de": "ei eier schale",
+    "en": "egg eggshell shell",
+    "zh-TW": "蛋 蛋殼 雞蛋"
+   },
+   "tip": {
+    "de": "Fast überall roher Küchenabfall. Ausnahme Taichung: dort Restmüll.",
+    "en": "Raw food waste almost everywhere. Exception Taichung: general waste there.",
+    "zh-TW": "多數縣市屬於生廚餘。例外：臺中市要當一般垃圾。"
+   }
+  },
+  {
+   "id": "cooked_leftovers",
+   "cat": "K",
+   "name": {
+    "de": "Gekochte Essensreste",
+    "en": "Cooked leftovers",
+    "zh-TW": "剩菜剩飯"
+   },
+   "kw": {
+    "de": "essen reste",
+    "en": "food leftovers cooked",
+    "zh-TW": "剩菜 剩飯 熟食"
+   }
+  },
+  {
+   "id": "rice",
+   "cat": "K",
+   "name": {
+    "de": "Reis",
+    "en": "Rice",
+    "zh-TW": "米飯"
+   },
+   "kw": {
+    "de": "reis",
+    "en": "rice",
+    "zh-TW": "飯 米飯 白飯"
+   }
+  },
+  {
+   "id": "noodles",
+   "cat": "K",
+   "name": {
+    "de": "Nudeln",
+    "en": "Noodles",
+    "zh-TW": "麵條"
+   },
+   "kw": {
+    "de": "nudeln pasta",
+    "en": "noodles pasta",
+    "zh-TW": "麵 麵條 義大利麵"
+   }
+  },
+  {
+   "id": "tapioca",
+   "cat": "K",
+   "name": {
+    "de": "Tapioka-Perlen",
+    "en": "Tapioca pearls",
+    "zh-TW": "珍珠"
+   },
+   "kw": {
+    "de": "bubble tea perlen boba",
+    "en": "bubble tea pearls boba",
+    "zh-TW": "珍珠 粉圓 珍奶"
+   }
+  },
+  {
+   "id": "raw_meat",
+   "cat": "G",
+   "name": {
+    "de": "Rohes Fleisch",
+    "en": "Raw meat",
+    "zh-TW": "生肉"
+   },
+   "kw": {
+    "de": "fleisch roh innereien",
+    "en": "raw meat offal",
+    "zh-TW": "生肉 內臟 肉"
+   },
+   "tip": {
+    "de": "Seit 2026 kein Küchenabfall mehr, wegen der Afrikanischen Schweinepest.",
+    "en": "No longer food waste since 2026, because of African swine fever.",
+    "zh-TW": "因非洲豬瘟防疫，2026年起生肉不屬於廚餘。"
+   }
+  },
+  {
+   "id": "big_bones",
+   "cat": "G",
+   "name": {
+    "de": "Große Knochen",
+    "en": "Large bones",
+    "zh-TW": "大骨頭"
+   },
+   "kw": {
+    "de": "knochen schwein rind",
+    "en": "bones pork beef",
+    "zh-TW": "骨頭 大骨 豬骨"
+   },
+   "tip": {
+    "de": "Zu hart für die Anlagen.",
+    "en": "Too hard for the processing plants.",
+    "zh-TW": "太硬，會損壞處理設備。"
+   }
+  },
+  {
+   "id": "shells",
+   "cat": "G",
+   "name": {
+    "de": "Muschelschalen",
+    "en": "Clam and oyster shells",
+    "zh-TW": "貝殼"
+   },
+   "kw": {
+    "de": "muschel austern schale meeresfrüchte",
+    "en": "clam oyster shell seafood",
+    "zh-TW": "貝殼 蛤蜊 牡蠣 蚵殼"
+   },
+   "tip": {
+    "de": "Harte Schalen sind kein Küchenabfall.",
+    "en": "Hard shells are not food waste.",
+    "zh-TW": "硬殼類不是廚餘。"
+   }
+  },
+  {
+   "id": "durian_shell",
+   "cat": "K",
+   "name": {
+    "de": "Durian-Schale",
+    "en": "Durian shell",
+    "zh-TW": "榴槤殼"
+   },
+   "kw": {
+    "de": "durian",
+    "en": "durian",
+    "zh-TW": "榴槤 榴蓮"
+   },
+   "tip": {
+    "de": "In Taipei und New Taipei Kompost-Küchenabfall. In Städten mit Trennung roh / gekocht gehört harte Schale meist in den Restmüll. Fun Fact: Durian darf ohne Pflanzenzeugnis in die EU.",
+    "en": "Compost food waste in Taipei and New Taipei. In cities that split raw / cooked, hard shells usually go to general waste. Fun fact: durian may enter the EU without a plant health certificate.",
+    "zh-TW": "雙北屬於堆肥廚餘；生熟分開的縣市，硬殼多半要丟一般垃圾。"
+   }
+  },
+  {
+   "id": "pet_bottle",
+   "cat": "R",
+   "name": {
+    "de": "PET-Flasche",
+    "en": "PET bottle",
+    "zh-TW": "寶特瓶"
+   },
+   "kw": {
+    "de": "pet flasche plastik",
+    "en": "pet bottle plastic",
+    "zh-TW": "寶特瓶 塑膠瓶 瓶子"
+   }
+  },
+  {
+   "id": "alu_can",
+   "cat": "R",
+   "name": {
+    "de": "Aludose",
+    "en": "Aluminium can",
+    "zh-TW": "鋁罐"
+   },
+   "kw": {
+    "de": "dose alu bier cola",
+    "en": "can aluminium aluminum beer soda",
+    "zh-TW": "鋁罐 易開罐 啤酒 汽水"
+   }
+  },
+  {
+   "id": "glass_bottle",
+   "cat": "R",
+   "name": {
+    "de": "Glasflasche",
+    "en": "Glass bottle",
+    "zh-TW": "玻璃瓶"
+   },
+   "kw": {
+    "de": "glas flasche",
+    "en": "glass bottle jar",
+    "zh-TW": "玻璃 玻璃瓶 酒瓶"
+   }
+  },
+  {
+   "id": "cardboard",
+   "cat": "R",
+   "name": {
+    "de": "Karton",
+    "en": "Cardboard box",
+    "zh-TW": "紙箱"
+   },
+   "kw": {
+    "de": "karton pappe schachtel",
+    "en": "cardboard box carton",
+    "zh-TW": "紙箱 紙盒 瓦楞紙"
+   }
+  },
+  {
+   "id": "newspaper",
+   "cat": "R",
+   "name": {
+    "de": "Zeitung",
+    "en": "Newspaper",
+    "zh-TW": "報紙"
+   },
+   "kw": {
+    "de": "papier zeitung",
+    "en": "paper newspaper",
+    "zh-TW": "報紙 紙類 廢紙"
+   }
+  },
+  {
+   "id": "tetra_pak",
+   "cat": "R",
+   "name": {
+    "de": "Tetrapak",
+    "en": "Tetra Pak carton",
+    "zh-TW": "鋁箔包"
+   },
+   "kw": {
+    "de": "tetra milch saft",
+    "en": "tetra pak milk juice carton",
+    "zh-TW": "鋁箔包 利樂包 牛奶盒 果汁"
+   }
+  },
+  {
+   "id": "styrofoam",
+   "cat": "R",
+   "name": {
+    "de": "Styropor",
+    "en": "Styrofoam",
+    "zh-TW": "保麗龍"
+   },
+   "kw": {
+    "de": "styropor",
+    "en": "styrofoam polystyrene",
+    "zh-TW": "保麗龍"
+   }
+  },
+  {
+   "id": "clean_plastic_bag",
+   "cat": "R",
+   "name": {
+    "de": "Plastiktüte, sauber",
+    "en": "Plastic bag, clean",
+    "zh-TW": "乾淨塑膠袋"
+   },
+   "kw": {
+    "de": "tüte sackerl plastik",
+    "en": "plastic bag",
+    "zh-TW": "塑膠袋 袋子"
+   },
+   "tip": {
+    "de": "Nur sauber und aus einem Material. Faustregel: Licht scheint durch.",
+    "en": "Only clean and single material. Rule of thumb: light shines through.",
+    "zh-TW": "必須乾淨、單一材質。簡單判斷：可以透光。"
+   }
+  },
+  {
+   "id": "bubble_tea_cup",
+   "cat": "R",
+   "name": {
+    "de": "Bubble-Tea-Becher",
+    "en": "Bubble tea cup",
+    "zh-TW": "手搖飲杯"
+   },
+   "kw": {
+    "de": "becher bubble tea",
+    "en": "cup bubble tea drink",
+    "zh-TW": "手搖杯 飲料杯 珍奶杯"
+   },
+   "tip": {
+    "de": "Becher spülen. Reste und Perlen in den Küchenabfall.",
+    "en": "Rinse the cup. Leftovers and pearls go to food waste.",
+    "zh-TW": "杯子沖洗乾淨回收，剩下的飲料和珍珠倒進廚餘。"
+   }
+  },
+  {
+   "id": "battery",
+   "cat": "R",
+   "name": {
+    "de": "Batterie",
+    "en": "Battery",
+    "zh-TW": "廢電池"
+   },
+   "kw": {
+    "de": "batterie akku",
+    "en": "battery batteries",
+    "zh-TW": "電池 乾電池 鋰電池"
+   },
+   "tip": {
+    "de": "Getrennt abgeben, nie in den Restmüll. Lithium-Akkus lösen Wagenbrände aus.",
+    "en": "Hand in separately, never with general waste. Lithium batteries start fires in garbage trucks.",
+    "zh-TW": "單獨交回收，絕對不要丟一般垃圾。鋰電池會讓垃圾車起火。"
+   }
+  },
+  {
+   "id": "fluorescent_tube",
+   "cat": "R",
+   "name": {
+    "de": "Leuchtstoffröhre",
+    "en": "Fluorescent tube",
+    "zh-TW": "日光燈管"
+   },
+   "kw": {
+    "de": "lampe röhre leuchtstoff",
+    "en": "fluorescent tube lamp",
+    "zh-TW": "日光燈 燈管"
+   }
+  },
+  {
+   "id": "instant_noodle_bag",
+   "cat": "G",
+   "name": {
+    "de": "Instantnudel-Tüte",
+    "en": "Instant noodle wrapper",
+    "zh-TW": "泡麵袋"
+   },
+   "kw": {
+    "de": "instant nudel tüte",
+    "en": "instant noodle wrapper bag",
+    "zh-TW": "泡麵 泡麵袋"
+   },
+   "tip": {
+    "de": "Verbundmaterial, nicht recycelbar.",
+    "en": "Composite material, not recyclable.",
+    "zh-TW": "複合材質，不能回收。"
+   }
+  },
+  {
+   "id": "chips_bag",
+   "cat": "G",
+   "name": {
+    "de": "Chips-Tüte",
+    "en": "Chips bag",
+    "zh-TW": "洋芋片袋"
+   },
+   "kw": {
+    "de": "chips snack tüte alu",
+    "en": "chips crisps snack bag",
+    "zh-TW": "洋芋片 零食袋"
+   },
+   "tip": {
+    "de": "Innen beschichtet. Verbundmaterial gehört in den Restmüll.",
+    "en": "Coated inside. Composite material goes to general waste.",
+    "zh-TW": "內層有鋁箔，複合材質要丟一般垃圾。"
+   }
+  },
+  {
+   "id": "cling_film",
+   "cat": "G",
+   "name": {
+    "de": "Frischhaltefolie",
+    "en": "Cling film",
+    "zh-TW": "保鮮膜"
+   },
+   "kw": {
+    "de": "folie frischhaltefolie",
+    "en": "cling film wrap",
+    "zh-TW": "保鮮膜"
+   }
+  },
+  {
+   "id": "rice_bag",
+   "cat": "G",
+   "name": {
+    "de": "Reissack",
+    "en": "Rice bag",
+    "zh-TW": "米袋"
+   },
+   "kw": {
+    "de": "reissack",
+    "en": "rice bag sack",
+    "zh-TW": "米袋"
+   }
+  },
+  {
+   "id": "dirty_plastic_bag",
+   "cat": "G",
+   "name": {
+    "de": "Schmutzige Plastiktüte",
+    "en": "Dirty plastic bag",
+    "zh-TW": "髒塑膠袋"
+   },
+   "kw": {
+    "de": "tüte dreckig fettig",
+    "en": "dirty greasy bag",
+    "zh-TW": "髒 油膩 塑膠袋"
+   }
+  },
+  {
+   "id": "used_tissue",
+   "cat": "G",
+   "name": {
+    "de": "Benutztes Taschentuch",
+    "en": "Used tissue",
+    "zh-TW": "用過的衛生紙"
+   },
+   "kw": {
+    "de": "taschentuch tempo",
+    "en": "tissue napkin",
+    "zh-TW": "衛生紙 面紙"
+   }
+  },
+  {
+   "id": "diaper",
+   "cat": "G",
+   "name": {
+    "de": "Windel",
+    "en": "Diaper",
+    "zh-TW": "尿布"
+   },
+   "kw": {
+    "de": "windel",
+    "en": "diaper nappy",
+    "zh-TW": "尿布"
+   }
+  },
+  {
+   "id": "cigarette_butt",
+   "cat": "G",
+   "name": {
+    "de": "Zigarettenstummel",
+    "en": "Cigarette butt",
+    "zh-TW": "菸蒂"
+   },
+   "kw": {
+    "de": "zigarette tschick",
+    "en": "cigarette butt",
+    "zh-TW": "菸蒂 煙蒂 香菸"
+   }
+  },
+  {
+   "id": "greasy_pizza_box",
+   "cat": "G",
+   "name": {
+    "de": "Fettiger Pizzakarton",
+    "en": "Greasy pizza box",
+    "zh-TW": "油膩披薩盒"
+   },
+   "kw": {
+    "de": "pizza karton fettig",
+    "en": "pizza box greasy",
+    "zh-TW": "披薩盒 油膩 紙盒"
+   },
+   "tip": {
+    "de": "Fettiges Papier ist kein Wertstoff.",
+    "en": "Greasy paper is not recyclable.",
+    "zh-TW": "沾油的紙類不能回收。"
+   }
+  },
+  {
+   "id": "wood_furniture",
+   "cat": "B",
+   "name": {
+    "de": "Holzmöbel",
+    "en": "Wooden furniture",
+    "zh-TW": "木製家具"
+   },
+   "kw": {
+    "de": "möbel schrank tisch stuhl regal holz",
+    "en": "furniture wardrobe table chair shelf wood",
+    "zh-TW": "家具 衣櫃 桌子 椅子 櫃子 木頭"
+   },
+   "tip": {
+    "de": "Vorher zerlegen. Termin beim Clean-Team des Bezirks.",
+    "en": "Take it apart first. Book a pickup with the district clean-up team.",
+    "zh-TW": "先拆解，再跟區清潔隊預約清運。"
+   }
+  },
+  {
+   "id": "wood_scraps",
+   "cat": "B",
+   "name": {
+    "de": "Holzbretter, Holzreste vom Heimwerken",
+    "en": "Wooden boards, DIY wood scraps",
+    "zh-TW": "木板、自行修繕木料"
+   },
+   "kw": {
+    "de": "holz brett latte spanplatte heimwerken",
+    "en": "wood board plank plywood diy",
+    "zh-TW": "木板 木條 夾板 木頭 修繕"
+   },
+   "tip": {
+    "de": "Reste vom eigenen Heimwerken zählen als Sperrmüll. Bündeln und Termin ausmachen.",
+    "en": "Scraps from your own DIY count as bulky waste. Bundle them and book a pickup.",
+    "zh-TW": "家戶自行修繕的木料屬於巨大垃圾，綁好後預約清運。"
+   }
+  },
+  {
+   "id": "branches",
+   "cat": "B",
+   "name": {
+    "de": "Äste vom Balkon oder Garten",
+    "en": "Branches from balcony or garden",
+    "zh-TW": "修剪樹枝"
+   },
+   "kw": {
+    "de": "ast äste zweig baumschnitt",
+    "en": "branch branches twigs pruning",
+    "zh-TW": "樹枝 枝葉 修剪"
+   }
+  },
+  {
+   "id": "chopsticks",
+   "cat": "G",
+   "name": {
+    "de": "Essstäbchen aus Holz",
+    "en": "Wooden chopsticks",
+    "zh-TW": "免洗筷"
+   },
+   "kw": {
+    "de": "stäbchen chopsticks zahnstocher",
+    "en": "chopsticks toothpick",
+    "zh-TW": "免洗筷 竹筷 牙籤"
+   },
+   "tip": {
+    "de": "Kleines Holz ist Restmüll.",
+    "en": "Small wood is general waste.",
+    "zh-TW": "小木頭屬於一般垃圾。"
+   }
+  },
+  {
+   "id": "paint_liquid",
+   "cat": "G",
+   "name": {
+    "de": "Farbreste, flüssig",
+    "en": "Leftover paint, liquid",
+    "zh-TW": "剩餘油漆"
+   },
+   "kw": {
+    "de": "farbe farbreste lack wandfarbe dispersion",
+    "en": "paint leftover lacquer wall paint",
+    "zh-TW": "油漆 剩油漆 漆"
+   },
+   "tip": {
+    "de": "Nie flüssig in den Müll oder den Abfluss. Kleine Reste auf alte Lappen oder Zeitung streichen, trocknen lassen, gut verpackt in den Restmüll. Die leere Dose ist Wertstoff. Lösungsmittel-Lacke und große Mengen: beim Clean-Team fragen.",
+    "en": "Never pour liquid paint into the trash or drain. Spread small amounts on old rags or newspaper, let dry, pack well, general waste. The empty can is recyclable. Solvent paints and large amounts: ask the clean-up team.",
+    "zh-TW": "不可直接倒進垃圾或水溝。少量用舊布或報紙吸乾，包好丟一般垃圾，空桶回收。溶劑型油漆或大量請洽清潔隊。"
+   }
+  },
+  {
+   "id": "empty_paint_can",
+   "cat": "R",
+   "name": {
+    "de": "Leere Farbdose",
+    "en": "Empty paint can",
+    "zh-TW": "空油漆桶"
+   },
+   "kw": {
+    "de": "farbdose farbeimer lackdose eimer",
+    "en": "paint can bucket",
+    "zh-TW": "油漆桶 油漆罐"
+   },
+   "tip": {
+    "de": "Restlos leer und angetrocknet. Metall- oder Plastikeimer gehen an den Recycling-Wagen.",
+    "en": "Completely empty and dried. Metal or plastic buckets go to the recycling truck.",
+    "zh-TW": "完全倒空、晾乾後交資源回收車。"
+   }
+  },
+  {
+   "id": "power_bank",
+   "cat": "R",
+   "name": {
+    "de": "Powerbank",
+    "en": "Power bank",
+    "zh-TW": "行動電源"
+   },
+   "kw": {
+    "de": "powerbank akku ladegerät lithium",
+    "en": "power bank powerbank charger lithium",
+    "zh-TW": "行動電源 充電寶 鋰電池"
+   },
+   "tip": {
+    "de": "Nie in den Restmüll. Recycling-Wagen oder Sammelbox in 7-Eleven, FamilyMart, PX Mart, Carrefour, Watsons, Cosmed. Aufgeblähte Powerbanks nehmen die Läden nicht, die gehen an den Recycling-Wagen.",
+    "en": "Never in general waste. Recycling truck or collection box at 7-Eleven, FamilyMart, PX Mart, Carrefour, Watsons, Cosmed. Shops refuse swollen power banks; those go to the recycling truck.",
+    "zh-TW": "絕對不能丟一般垃圾。可交資源回收車，或拿到超商、全聯、家樂福、屈臣氏、康是美回收。膨脹的行動電源門市不收，請交資源回收車。"
+   }
+  },
+  {
+   "id": "gas_canister",
+   "cat": "R",
+   "name": {
+    "de": "Gaskartusche vom Tischkocher",
+    "en": "Camping stove gas canister",
+    "zh-TW": "卡式瓦斯罐"
+   },
+   "kw": {
+    "de": "gas kartusche kocher hotpot butan",
+    "en": "gas canister stove hotpot butane",
+    "zh-TW": "瓦斯罐 卡式爐 瓦斯"
+   },
+   "tip": {
+    "de": "Vier Schritte: leer machen, einzeln verpacken, 內有高壓瓶 (ㄋㄟˋ ㄧㄡˇ ㄍㄠ ㄧㄚ ㄆㄧㄥˊ, Druckbehälter drin) draufschreiben, an den Recycling-Wagen. Nie anstechen.",
+    "en": "Four steps: use it up, pack it separately, write 內有高壓瓶 (pressure container inside) on it, hand it to the recycling truck. Never puncture it.",
+    "zh-TW": "回收四步驟：確認用完、單獨打包、標示「內有高壓瓶」、交給資源回收車。不可自行戳洞。"
+   }
+  },
+  {
+   "id": "spray_can",
+   "cat": "R",
+   "name": {
+    "de": "Spraydose (Haarspray, Sonnenspray, Insektenspray, Sprühlack)",
+    "en": "Spray can (hairspray, sunscreen, insect spray, spray paint)",
+    "zh-TW": "噴霧罐"
+   },
+   "kw": {
+    "de": "spray spraydose haarspray deo insekten sprühlack aerosol",
+    "en": "spray can aerosol hairspray deodorant insect",
+    "zh-TW": "噴霧 噴霧罐 髮膠 防曬噴霧 殺蟲劑 噴漆"
+   },
+   "tip": {
+    "de": "Wie die Gaskartusche: leer sprühen im Freien, einzeln verpacken, beschriften, an den Recycling-Wagen. Nicht anstechen.",
+    "en": "Like the gas canister: spray empty outdoors, pack separately, label it, hand to the recycling truck. Do not puncture.",
+    "zh-TW": "跟瓦斯罐一樣：在空曠處排空、單獨打包、標示後交資源回收車。不可戳洞。"
+   }
+  },
+  {
+   "id": "lighter",
+   "cat": "R",
+   "name": {
+    "de": "Feuerzeug",
+    "en": "Lighter",
+    "zh-TW": "打火機"
+   },
+   "kw": {
+    "de": "feuerzeug",
+    "en": "lighter",
+    "zh-TW": "打火機"
+   },
+   "tip": {
+    "de": "Leer machen und einzeln abgeben. Feuerzeuge lösen Brände im Recycling-Wagen aus.",
+    "en": "Empty it and hand it in separately. Lighters start fires in recycling trucks.",
+    "zh-TW": "用完後單獨交回收，打火機會讓回收車起火。"
+   }
+  },
+  {
+   "id": "light_bulb",
+   "cat": "R",
+   "name": {
+    "de": "Glühbirne, LED-Lampe",
+    "en": "Light bulb, LED lamp",
+    "zh-TW": "燈泡、LED燈"
+   },
+   "kw": {
+    "de": "glühbirne led lampe birne leuchtmittel",
+    "en": "light bulb led lamp",
+    "zh-TW": "燈泡 LED 燈"
+   },
+   "tip": {
+    "de": "Einzeln abgeben, nicht zu anderem Wertstoff. Viele Leuchtmittel enthalten Quecksilber.",
+    "en": "Hand in separately, not with other recyclables. Many bulbs contain mercury.",
+    "zh-TW": "單獨交回收，不要跟其他回收物混在一起，很多燈泡含汞。"
+   }
+  },
+  {
+   "id": "fuel_paste",
+   "cat": "G",
+   "name": {
+    "de": "Spirituspaste, Brennpaste",
+    "en": "Fuel paste, alcohol gel",
+    "zh-TW": "酒精膏、燃料膏"
+   },
+   "kw": {
+    "de": "brennpaste spiritus fondue rechaud",
+    "en": "fuel paste alcohol gel chafing",
+    "zh-TW": "酒精膏 燃料膏 保溫膏"
+   },
+   "tip": {
+    "de": "Aufbrauchen. Reste mit Zeitung oder Stoff aufsaugen, dicht verpacken, Restmüll.",
+    "en": "Use it up. Soak up leftovers with newspaper or cloth, pack tightly, general waste.",
+    "zh-TW": "用完，剩下的用報紙或布吸乾，包好防漏，丟一般垃圾。"
+   }
+  },
+  {
+   "id": "small_appliance",
+   "cat": "R",
+   "name": {
+    "de": "Luftreiniger, Kleingeräte",
+    "en": "Air purifier, small appliances",
+    "zh-TW": "空氣清淨機、小家電"
+   },
+   "kw": {
+    "de": "luftreiniger toaster föhn wasserkocher reiskocher kleingerät mixer",
+    "en": "air purifier toaster hair dryer kettle rice cooker blender appliance",
+    "zh-TW": "空氣清淨機 小家電 吹風機 電鍋 熱水壺 果汁機"
+   },
+   "tip": {
+    "de": "Kleingeräte an den Recycling-Wagen. Feste Sachen (立體類, ㄌㄧˋ ㄊㄧˇ ㄌㄟˋ) nimmt er am Di, Do und Sa.",
+    "en": "Small appliances go to the recycling truck. In Taipei solid items (立體類) on Tue, Thu and Sat.",
+    "zh-TW": "小家電交資源回收車。臺北市立體類每週二、四、六收。"
+   }
+  },
+  {
+   "id": "large_appliance",
+   "cat": "R",
+   "name": {
+    "de": "Kühlschrank, Waschmaschine, Klimaanlage",
+    "en": "Fridge, washing machine, air conditioner",
+    "zh-TW": "冰箱、洗衣機、冷氣"
+   },
+   "kw": {
+    "de": "kühlschrank waschmaschine klimaanlage fernseher großgerät",
+    "en": "fridge refrigerator washing machine air conditioner tv",
+    "zh-TW": "冰箱 洗衣機 冷氣 電視 大型家電"
+   },
+   "tip": {
+    "de": "Großgeräte nimmt der Händler beim Neukauf zurück. Sonst Termin beim Clean-Team.",
+    "en": "The dealer takes back large appliances when you buy new. Otherwise book a pickup with the clean-up team.",
+    "zh-TW": "買新機時可請賣家回收舊機，否則預約清潔隊。"
+   }
+  },
+  {
+   "id": "phone_laptop",
+   "cat": "R",
+   "name": {
+    "de": "Handy, Laptop, Ladegerät",
+    "en": "Phone, laptop, charger",
+    "zh-TW": "手機、筆電、充電器"
+   },
+   "kw": {
+    "de": "handy laptop computer ladegerät kabel tablet",
+    "en": "phone laptop computer charger cable tablet",
+    "zh-TW": "手機 筆電 電腦 充電器 平板"
+   },
+   "tip": {
+    "de": "Recycling-Wagen oder Handyshops. Vorher Daten löschen.",
+    "en": "Recycling truck or phone shops. Wipe your data first.",
+    "zh-TW": "交資源回收車或通訊行，記得先刪除資料。"
+   }
+  },
+  {
+   "id": "old_clothes",
+   "cat": "R",
+   "name": {
+    "de": "Alte Kleidung",
+    "en": "Old clothes",
+    "zh-TW": "舊衣"
+   },
+   "kw": {
+    "de": "kleidung kleider hose hemd jacke gewand",
+    "en": "clothes clothing trousers shirt jacket",
+    "zh-TW": "舊衣 衣服 褲子 外套"
+   },
+   "tip": {
+    "de": "Nur saubere, tragbare Oberbekleidung: Recycling-Wagen oder Altkleiderbox. Unterwäsche, Socken, Schuhe, Hüte, Handtücher, Bettwäsche, Decken, Vorhänge und Teppiche zählen nicht dazu. (Regel aus New Taipei)",
+    "en": "Only clean, wearable outerwear: recycling truck or used-clothes bin. Underwear, socks, shoes, hats, towels, bedding, blankets, curtains and carpets don't count. (New Taipei rule)",
+    "zh-TW": "只收乾淨可穿的外衣：交資源回收車或舊衣回收箱。內衣、襪子、鞋子、帽子、毛巾、床單、棉被、窗簾、地毯不算。（新北市規定）"
+   }
+  },
+  {
+   "id": "underwear_towels",
+   "cat": "G",
+   "name": {
+    "de": "Unterwäsche, Socken, Handtücher",
+    "en": "Underwear, socks, towels",
+    "zh-TW": "內衣、襪子、毛巾"
+   },
+   "kw": {
+    "de": "unterwäsche socken handtuch bettwäsche",
+    "en": "underwear socks towel bedding",
+    "zh-TW": "內衣 襪子 毛巾 床單"
+   },
+   "tip": {
+    "de": "Keine Altkleider. Restmüll.",
+    "en": "Not old clothes. General waste.",
+    "zh-TW": "不算舊衣，丟一般垃圾。"
+   }
+  },
+  {
+   "id": "beanbag",
+   "cat": "G",
+   "name": {
+    "de": "Sitzsack, Sofakissen, Sitzkissen",
+    "en": "Beanbag, sofa cushions, seat cushions",
+    "zh-TW": "懶骨頭、沙發墊、坐墊"
+   },
+   "kw": {
+    "de": "sitzsack kissen sofakissen polster",
+    "en": "beanbag cushion pillow sofa",
+    "zh-TW": "懶骨頭 沙發墊 坐墊 抱枕"
+   },
+   "tip": {
+    "de": "Laut Stadt Taipei Restmüll, im Spezial-Müllsack. Ja, auch der Sitzsack.",
+    "en": "General waste in the official bag, says Taipei. Yes, the beanbag too.",
+    "zh-TW": "臺北市規定裝專用垃圾袋丟一般垃圾，懶骨頭也是。"
+   }
+  },
+  {
+   "id": "picnic_mat",
+   "cat": "G",
+   "name": {
+    "de": "Picknickdecke, Strandmatte",
+    "en": "Picnic blanket, beach mat",
+    "zh-TW": "野餐墊、海灘墊"
+   },
+   "kw": {
+    "de": "picknick strandmatte campingmatte isomatte",
+    "en": "picnic beach mat camping mat",
+    "zh-TW": "野餐墊 海灘墊 露營墊"
+   },
+   "tip": {
+    "de": "Restmüll.",
+    "en": "General waste.",
+    "zh-TW": "丟一般垃圾。"
+   }
+  },
+  {
+   "id": "receipt",
+   "cat": "G",
+   "name": {
+    "de": "Kassenbon, Thermopapier",
+    "en": "Receipt, thermal paper",
+    "zh-TW": "發票、感熱紙"
+   },
+   "kw": {
+    "de": "kassenbon bon rechnung thermopapier fax",
+    "en": "receipt thermal paper fax invoice",
+    "zh-TW": "發票 收據 感熱紙 傳真紙"
+   },
+   "tip": {
+    "de": "Thermopapier ist kein Papier-Wertstoff. Restmüll. Vorher prüfen, ob die Rechnungslotterie gewonnen hat. (Regel aus New Taipei)",
+    "en": "Thermal paper is not paper recycling. General waste. Check the receipt lottery first. (New Taipei rule)",
+    "zh-TW": "感熱紙不是紙類回收，丟一般垃圾。丟之前先對發票！（新北市規定）"
+   }
+  },
+  {
+   "id": "foil_stickers",
+   "cat": "G",
+   "name": {
+    "de": "Alufolie, Aufkleber, Kaugummipapier",
+    "en": "Aluminium foil, stickers, gum wrappers",
+    "zh-TW": "鋁箔紙、貼紙、口香糖紙"
+   },
+   "kw": {
+    "de": "alufolie aufkleber sticker kaugummi",
+    "en": "foil aluminium stickers gum wrapper",
+    "zh-TW": "鋁箔紙 貼紙 口香糖紙"
+   },
+   "tip": {
+    "de": "Restmüll. (Regel aus New Taipei)",
+    "en": "General waste. (New Taipei rule)",
+    "zh-TW": "丟一般垃圾。（新北市規定）"
+   }
+  },
+  {
+   "id": "mirror",
+   "cat": "G",
+   "name": {
+    "de": "Spiegel",
+    "en": "Mirror",
+    "zh-TW": "鏡子"
+   },
+   "kw": {
+    "de": "spiegel",
+    "en": "mirror",
+    "zh-TW": "鏡子 鏡"
+   },
+   "tip": {
+    "de": "Spiegel ist kein Glas-Wertstoff. Einwickeln, beschriften, Restmüll. (Regel aus New Taipei)",
+    "en": "A mirror is not glass recycling. Wrap, label, general waste. (New Taipei rule)",
+    "zh-TW": "鏡子不是玻璃回收，包好標示後丟一般垃圾。（新北市規定）"
+   }
+  },
+  {
+   "id": "joss_paper_ash",
+   "cat": "G",
+   "name": {
+    "de": "Opfergeld, Räucherasche",
+    "en": "Joss paper, incense ash",
+    "zh-TW": "金紙、香灰"
+   },
+   "kw": {
+    "de": "opfergeld räucher asche weihrauch tempel joss",
+    "en": "joss paper incense ash temple",
+    "zh-TW": "金紙 香灰 紙錢 燒香"
+   },
+   "tip": {
+    "de": "金紙 (ㄐㄧㄣ ㄓˇ, Opfergeld) und 香灰 (ㄒㄧㄤ ㄏㄨㄟ, Räucherasche). Asche erst komplett auskühlen lassen und mit Wasser mischen. Glut im Müllwagen setzt ihn in Brand. Opfergeld ist kein Papier-Wertstoff.",
+    "en": "金紙 (joss paper) and 香灰 (incense ash). Let ash cool completely and mix with water. Embers set garbage trucks on fire. Joss paper is not paper recycling.",
+    "zh-TW": "香灰要完全熄滅、加水後再丟，避免垃圾車起火。金紙不屬於紙類回收。"
+   }
+  },
+  {
+   "id": "candles",
+   "cat": "G",
+   "name": {
+    "de": "Kerzen",
+    "en": "Candles",
+    "zh-TW": "蠟燭"
+   },
+   "kw": {
+    "de": "kerze kerzen",
+    "en": "candle candles",
+    "zh-TW": "蠟燭"
+   },
+   "tip": {
+    "de": "Restmüll.",
+    "en": "General waste.",
+    "zh-TW": "丟一般垃圾。"
+   }
+  },
+  {
+   "id": "lychee_shells",
+   "cat": "K",
+   "name": {
+    "de": "Lychee-, Longan-Schalen",
+    "en": "Lychee and longan shells",
+    "zh-TW": "荔枝殼、龍眼殼"
+   },
+   "kw": {
+    "de": "lychee litschi longan",
+    "en": "lychee litchi longan",
+    "zh-TW": "荔枝 龍眼"
+   },
+   "tip": {
+    "de": "Kompost-Küchenabfall.",
+    "en": "Compost food waste.",
+    "zh-TW": "堆肥廚餘。"
+   }
+  },
+  {
+   "id": "coconut_shell",
+   "cat": "K",
+   "name": {
+    "de": "Kokosnuss-Schale",
+    "en": "Coconut shell",
+    "zh-TW": "椰子殼"
+   },
+   "kw": {
+    "de": "kokos kokosnuss",
+    "en": "coconut",
+    "zh-TW": "椰子 椰子殼"
+   },
+   "tip": {
+    "de": "In Taipei Kompost-Küchenabfall. In Städten mit Trennung roh / gekocht meist Restmüll.",
+    "en": "Compost food waste in Taipei. In cities that split raw / cooked usually general waste.",
+    "zh-TW": "臺北市屬於堆肥廚餘；生熟分開的縣市多半丟一般垃圾。"
+   }
+  },
+  {
+   "id": "expired_flour",
+   "cat": "K",
+   "name": {
+    "de": "Abgelaufenes Mehl, Milchpulver",
+    "en": "Expired flour, milk powder",
+    "zh-TW": "過期麵粉、奶粉"
+   },
+   "kw": {
+    "de": "mehl milchpulver pulver stärke",
+    "en": "flour milk powder starch",
+    "zh-TW": "麵粉 奶粉 太白粉 粉"
+   },
+   "tip": {
+    "de": "Mit Wasser mischen und als Küchenabfall abgeben. Feiner Staub kann in heißen Anlagen explodieren.",
+    "en": "Mix with water and hand in as food waste. Fine dust can explode in hot plants.",
+    "zh-TW": "加水拌勻後當廚餘，粉塵在高溫下可能爆炸。"
+   }
+  },
+  {
+   "id": "crab_shells",
+   "cat": "G",
+   "name": {
+    "de": "Krabben- und Hummerschalen",
+    "en": "Crab and lobster shells",
+    "zh-TW": "螃蟹殼、龍蝦殼"
+   },
+   "kw": {
+    "de": "krabbe hummer krebs langusten",
+    "en": "crab lobster shell",
+    "zh-TW": "螃蟹 龍蝦 蟹殼"
+   },
+   "tip": {
+    "de": "Harte Schalen sind Restmüll, auch Krabbe und Hummer.",
+    "en": "Hard shells are general waste, crab and lobster too.",
+    "zh-TW": "硬殼類丟一般垃圾。"
+   }
+  },
+  {
+   "id": "water_beads",
+   "cat": "G",
+   "name": {
+    "de": "Wasserperlen, Hydroperlen",
+    "en": "Water beads, gel beads",
+    "zh-TW": "水晶寶寶、吸水珠"
+   },
+   "kw": {
+    "de": "wasserperlen hydroperlen gelperlen orbeez",
+    "en": "water beads gel beads orbeez",
+    "zh-TW": "水晶寶寶 吸水珠 水晶土"
+   },
+   "tip": {
+    "de": "Restmüll. Nie in den Abfluss, sie quellen auf und verstopfen Rohre.",
+    "en": "General waste. Never down the drain: they swell and block pipes.",
+    "zh-TW": "丟一般垃圾。千萬別倒進水管，會膨脹塞住。"
+   }
+  },
+  {
+   "id": "bb_pellets",
+   "cat": "G",
+   "name": {
+    "de": "BB-Kugeln (Softair)",
+    "en": "BB pellets (airsoft)",
+    "zh-TW": "BB彈"
+   },
+   "kw": {
+    "de": "bb softair kugeln airsoft",
+    "en": "bb pellets airsoft",
+    "zh-TW": "BB彈 漆彈"
+   },
+   "tip": {
+    "de": "Restmüll.",
+    "en": "General waste.",
+    "zh-TW": "丟一般垃圾。"
+   }
+  },
+  {
+   "id": "diatomite",
+   "cat": "G",
+   "name": {
+    "de": "Kieselgur-Pulver",
+    "en": "Diatomaceous earth powder",
+    "zh-TW": "矽藻土粉"
+   },
+   "kw": {
+    "de": "kieselgur diatomeen",
+    "en": "diatomaceous earth diatomite",
+    "zh-TW": "矽藻土"
+   },
+   "tip": {
+    "de": "Laut Stadt Taipei nicht recycelbar. Lieber verschenken.",
+    "en": "Not recyclable, says Taipei. Better give it away.",
+    "zh-TW": "臺北市規定不可回收，建議送給有需要的人。"
+   }
+  },
+  {
+   "id": "lunch_box",
+   "cat": "R",
+   "name": {
+    "de": "Plastik-Essensbox, hitzefest",
+    "en": "Plastic lunch box, heat-resistant",
+    "zh-TW": "耐熱塑膠便當盒"
+   },
+   "kw": {
+    "de": "lunchbox essensbox bento box mikrowelle",
+    "en": "lunch box bento container microwave",
+    "zh-TW": "便當盒 餐盒 塑膠盒"
+   },
+   "tip": {
+    "de": "Gespült an den Recycling-Wagen.",
+    "en": "Rinse and hand to the recycling truck.",
+    "zh-TW": "沖洗乾淨交資源回收車。"
+   }
+  },
+  {
+   "id": "plastic_folder",
+   "cat": "R",
+   "name": {
+    "de": "Plastik-Ordner, Klarsichtmappe",
+    "en": "Plastic folder, sheet protector",
+    "zh-TW": "塑膠資料夾"
+   },
+   "kw": {
+    "de": "ordner mappe klarsicht schnellhefter",
+    "en": "folder file sleeve binder",
+    "zh-TW": "資料夾 文件夾 L夾"
+   },
+   "tip": {
+    "de": "Wertstoff Plastik.",
+    "en": "Plastic recycling.",
+    "zh-TW": "塑膠類回收。"
+   }
+  },
+  {
+   "id": "metal_rod",
+   "cat": "R",
+   "name": {
+    "de": "Gardinenstange, Wäschestange aus Metall",
+    "en": "Curtain rod, metal drying pole",
+    "zh-TW": "窗簾桿、曬衣桿"
+   },
+   "kw": {
+    "de": "stange gardinenstange wäschestange metall",
+    "en": "curtain rod drying pole metal",
+    "zh-TW": "窗簾桿 曬衣桿 金屬"
+   },
+   "tip": {
+    "de": "Metall-Wertstoff.",
+    "en": "Metal recycling.",
+    "zh-TW": "金屬類回收。"
+   }
+  },
+  {
+   "id": "hard_hat",
+   "cat": "R",
+   "name": {
+    "de": "Bauhelm",
+    "en": "Hard hat",
+    "zh-TW": "工地安全帽"
+   },
+   "kw": {
+    "de": "helm bauhelm schutzhelm",
+    "en": "hard hat helmet",
+    "zh-TW": "安全帽 工地帽"
+   },
+   "tip": {
+    "de": "Plastik-Wertstoff.",
+    "en": "Plastic recycling.",
+    "zh-TW": "塑膠類回收。"
+   }
+  },
+  {
+   "id": "tyres",
+   "cat": "R",
+   "name": {
+    "de": "Reifen (Auto, Roller, Fahrrad)",
+    "en": "Tyres (car, scooter, bicycle)",
+    "zh-TW": "輪胎（汽車、機車、腳踏車）"
+   },
+   "kw": {
+    "de": "reifen roller fahrrad scooter mantel",
+    "en": "tyre tire scooter bicycle",
+    "zh-TW": "輪胎 機車 腳踏車 內胎"
+   },
+   "tip": {
+    "de": "Mäntel nimmt der Reifenhändler oder die Werkstatt. Schläuche und Felgen vorher trennen.",
+    "en": "Tyre shops or garages take the tyres. Separate tubes and rims first.",
+    "zh-TW": "交給輪胎行或修車廠，內胎和輪圈先分開。"
+   }
+  },
+  {
+   "id": "fitness_equipment",
+   "cat": "B",
+   "name": {
+    "de": "Laufband, Spinning-Bike, Fitnessgeräte",
+    "en": "Treadmill, spinning bike, fitness gear",
+    "zh-TW": "跑步機、飛輪、健身器材"
+   },
+   "kw": {
+    "de": "laufband fitness hantelbank spinning ergometer",
+    "en": "treadmill spinning bike fitness bench",
+    "zh-TW": "跑步機 飛輪 健身器材 健身"
+   },
+   "tip": {
+    "de": "Sperrmüll. Termin beim Clean-Team.",
+    "en": "Bulky waste. Book a pickup with the clean-up team.",
+    "zh-TW": "巨大垃圾，預約清潔隊。"
+   }
+  },
+  {
+   "id": "office_chair",
+   "cat": "B",
+   "name": {
+    "de": "Bürostuhl, Gaming-Stuhl",
+    "en": "Office chair, gaming chair",
+    "zh-TW": "辦公椅、電競椅"
+   },
+   "kw": {
+    "de": "bürostuhl gaming stuhl schreibtischstuhl",
+    "en": "office chair gaming chair desk chair",
+    "zh-TW": "辦公椅 電競椅 椅子"
+   },
+   "tip": {
+    "de": "Sperrmüll. Termin beim Clean-Team.",
+    "en": "Bulky waste. Book a pickup with the clean-up team.",
+    "zh-TW": "巨大垃圾，預約清潔隊。"
+   }
+  },
+  {
+   "id": "stroller",
+   "cat": "B",
+   "name": {
+    "de": "Kinderwagen, Babybett",
+    "en": "Stroller, baby cot",
+    "zh-TW": "嬰兒車、嬰兒床"
+   },
+   "kw": {
+    "de": "kinderwagen babybett buggy wiege",
+    "en": "stroller pram baby cot crib",
+    "zh-TW": "嬰兒車 嬰兒床 推車"
+   },
+   "tip": {
+    "de": "Sperrmüll. Termin beim Clean-Team.",
+    "en": "Bulky waste. Book a pickup with the clean-up team.",
+    "zh-TW": "巨大垃圾，預約清潔隊。"
+   }
+  },
+  {
+   "id": "tree_trunk",
+   "cat": "B",
+   "name": {
+    "de": "Baumstamm, große Äste",
+    "en": "Tree trunk, large branches",
+    "zh-TW": "樹幹、大樹枝"
+   },
+   "kw": {
+    "de": "baum stamm äste",
+    "en": "tree trunk logs branches",
+    "zh-TW": "樹幹 木頭 樹枝"
+   },
+   "tip": {
+    "de": "Sperrmüll. Termin beim Clean-Team.",
+    "en": "Bulky waste. Book a pickup with the clean-up team.",
+    "zh-TW": "巨大垃圾，預約清潔隊。"
+   }
+  },
+  {
+   "id": "broken_ceramics",
+   "cat": "G",
+   "name": {
+    "de": "Zerbrochene Keramik",
+    "en": "Broken ceramics",
+    "zh-TW": "破碎陶瓷"
+   },
+   "kw": {
+    "de": "keramik teller tasse",
+    "en": "ceramic plate cup",
+    "zh-TW": "陶瓷 碗盤 杯子 破碗"
+   },
+   "tip": {
+    "de": "Einwickeln und beschriften. Die Müllmänner danken.",
+    "en": "Wrap and label it. The collectors will thank you.",
+    "zh-TW": "包好並標示，清潔隊員會感謝你。"
+   }
+  }
+ ],
+ "cookedIds": [
+  "cooked_leftovers",
+  "rice",
+  "noodles",
+  "tapioca",
+  "expired_flour"
+ ],
+ "hardIds": [
+  "durian_shell",
+  "coconut_shell"
+ ],
+ "eggId": "eggshells",
+ "quick": [
+  "raw_meat",
+  "bubble_tea_cup",
+  "chips_bag",
+  "eggshells",
+  "shells",
+  "battery"
+ ],
+ "customs": {
+  "tw": [
+   {
+    "name": {
+     "de": "Wurst, Speck, Schinken, Leberkäse",
+     "en": "Sausage, bacon, ham, meatloaf",
+     "zh-TW": "香腸、培根、火腿、肉餅"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Verboten. Aus Ländern mit Schweinepest (z. B. Deutschland, Italien, Ungarn) kostet es NT$200.000 beim ersten Mal, NT$1 Mio. beim zweiten. Österreich war bis Ende 2026 frei. Mitnehmen darfst du trotzdem nichts.",
+     "en": "Banned. From countries with African swine fever (e.g. Germany, Italy, Hungary) it costs NT$200,000 the first time and NT$1 million the second. Austria was free of it as of late 2026. You still can't bring any.",
+     "zh-TW": "禁止攜帶。來自非洲豬瘟發生國（如德國、義大利、匈牙利）初犯罰20萬元，再犯100萬元。奧地利至2026年底未發生疫情，但同樣不可攜帶。"
+    }
+   },
+   {
+    "name": {
+     "de": "Andere Fleischprodukte",
+     "en": "Other meat products",
+     "zh-TW": "其他肉製品"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Grundsätzlich nicht mitnehmen. Vor der Kontrolle in die Quarantäne-Tonne werfen oder melden.",
+     "en": "Don't bring them. Drop them in the quarantine bin before inspection or declare.",
+     "zh-TW": "原則上不要攜帶，通關前丟入檢疫桶或主動申報。"
+    }
+   },
+   {
+    "name": {
+     "de": "Bordessen mit Fleisch",
+     "en": "In-flight meal with meat",
+     "zh-TW": "含肉的機上餐點"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Das Sandwich aus dem Flieger darf nicht mit. Aufessen oder in die Tonne.",
+     "en": "The sandwich from the plane may not come along. Eat it or bin it.",
+     "zh-TW": "飛機上的三明治不能帶下機，吃掉或丟掉。"
+    }
+   },
+   {
+    "name": {
+     "de": "Fertigsuppe mit Fleischpulver",
+     "en": "Instant soup with meat powder",
+     "zh-TW": "含肉粉的泡麵、湯包"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Auch Pulver mit Schweinefleisch gilt als Schweinefleischprodukt.",
+     "en": "Powder containing pork counts as a pork product too.",
+     "zh-TW": "含豬肉成分的調味粉也算豬肉製品。"
+    }
+   },
+   {
+    "name": {
+     "de": "E-Zigarette, Liquids",
+     "en": "E-cigarette, liquids",
+     "zh-TW": "電子煙、煙油"
+    },
+    "light": "r",
+    "detail": {
+     "de": "In Taiwan komplett verboten.",
+     "en": "Completely banned in Taiwan.",
+     "zh-TW": "臺灣全面禁止。"
+    }
+   },
+   {
+    "name": {
+     "de": "Tabak-Sticks aus dem Ausland",
+     "en": "Heated tobacco sticks bought abroad",
+     "zh-TW": "國外購買的加熱菸菸彈"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Nur in Taiwan zugelassene Sticks sind erlaubt. Im Ausland gekaufte Sticks: Strafe NT$50.000 bis NT$5 Mio.",
+     "en": "Only sticks approved in Taiwan are allowed. Sticks bought abroad: fine NT$50,000 to NT$5 million.",
+     "zh-TW": "只允許臺灣核准的品項，國外購買的菸彈可罰5萬至500萬元。"
+    }
+   },
+   {
+    "name": {
+     "de": "Zugelassene Tabak-Sticks bis 200 Stück",
+     "en": "Approved heated tobacco sticks up to 200",
+     "zh-TW": "核准加熱菸200支以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Seit 1. Februar 2026 zollfrei, aber nur aus dem Duty-free eines taiwanischen Flughafens. In Taiwan selbst gibt es zugelassene Marken ganz normal zu kaufen.",
+     "en": "Duty-free since 1 February 2026, but only from duty-free shops at Taiwanese airports. Approved brands are sold normally in Taiwan.",
+     "zh-TW": "2026年2月1日起免稅，但限於臺灣機場免稅店購買。"
+    }
+   },
+   {
+    "name": {
+     "de": "Frisches Obst",
+     "en": "Fresh fruit",
+     "zh-TW": "新鮮水果"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Verboten. Auch der angebissene Apfel aus dem Flieger.",
+     "en": "Banned. Even the half-eaten apple from the plane.",
+     "zh-TW": "禁止攜帶，飛機上吃剩的蘋果也不行。"
+    },
+    "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0350003",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Lebende Pflanzen, Samen",
+     "en": "Live plants, seeds",
+     "zh-TW": "活植物、種子"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Nur mit Pflanzenquarantäne erlaubt. Ohne Zeugnis daheim lassen.",
+     "en": "Only allowed with plant quarantine clearance. Without a certificate, leave them at home.",
+     "zh-TW": "須符合植物防疫檢疫規定，沒有檢疫證明請勿攜帶。"
+    },
+    "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0350003",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Medikamente",
+     "en": "Medicines",
+     "zh-TW": "藥品"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Nur für dich selbst. Rezeptpflichtiges ohne Rezept für 2 Monate, mit Rezept bis 6 Monate. Rezeptfreies bis 12 Packungen pro Sorte, insgesamt 36. Kontrollierte Mittel nur mit ärztlichem Rezept.",
+     "en": "For yourself only. Prescription drugs: 2 months without a prescription, up to 6 months with one. Over the counter: up to 12 packs per type, 36 in total. Controlled drugs only with a doctor's prescription.",
+     "zh-TW": "限自用。處方藥無處方箋以2個月用量為限，有處方箋以6個月為限。非處方藥每種12瓶（盒），合計36瓶（盒）。管制藥品須有醫師處方箋。"
+    },
+    "src": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Bargeld über NT$100.000",
+     "en": "Cash over NT$100,000",
+     "zh-TW": "現金超過新臺幣10萬元"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Melden. Fremdwährung über USD 10.000 und mehr als 20.000 RMB ebenfalls.",
+     "en": "Declare. Foreign currency over USD 10,000 and more than RMB 20,000 too.",
+     "zh-TW": "需申報；外幣超過等值1萬美元、人民幣超過2萬元亦同。"
+    },
+    "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0350003",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Alkohol bis 1,5 L",
+     "en": "Alcohol up to 1.5 L",
+     "zh-TW": "酒類1.5公升以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Ab 18 Jahren zollfrei. Darüber melden.",
+     "en": "Duty-free from age 18. Declare above that.",
+     "zh-TW": "年滿18歲免稅，超過需申報。"
+    },
+    "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0350003",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Zigaretten bis 200 Stück",
+     "en": "Cigarettes up to 200",
+     "zh-TW": "香菸200支以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Ab 20 Jahren zollfrei.",
+     "en": "Duty-free from age 20.",
+     "zh-TW": "年滿20歲免稅。"
+    },
+    "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0350003",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Einkäufe und Geschenke bis NT$35.000",
+     "en": "Shopping and gifts up to NT$35,000",
+     "zh-TW": "購物與禮品新臺幣3萬5千元以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Gesamtwert pro Person. Darüber verzollen.",
+     "en": "Total value per person. Pay duty above that.",
+     "zh-TW": "每人總值，超過需課稅。"
+    },
+    "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0350003",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Mozartkugeln, Manner-Schnitten",
+     "en": "Mozartkugeln, Manner wafers",
+     "zh-TW": "莫札特巧克力球、Manner威化餅"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Ohne Fleisch und Gelatine kein Problem. Der Mitbringsel-Klassiker.",
+     "en": "Fine without meat or gelatine. The classic souvenir.",
+     "zh-TW": "不含肉類與明膠就沒問題，經典伴手禮。"
+    }
+   }
+  ],
+  "eu": [
+   {
+    "name": {
+     "de": "Fleisch und Wurst",
+     "en": "Meat and sausage",
+     "zh-TW": "肉類和香腸"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Aus Nicht-EU-Ländern verboten. Auch getrocknetes Rindfleisch. Ungemeldete Ware wird vernichtet, dazu droht eine Strafe.",
+     "en": "Banned from non-EU countries. Dried beef too. Undeclared goods are destroyed and you may be fined.",
+     "zh-TW": "非歐盟國家的肉品禁止入境，牛肉乾也不行。未申報者會被沒收銷毀，並可能受罰。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Milchprodukte, Käse",
+     "en": "Dairy products, cheese",
+     "zh-TW": "乳製品、起司"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Aus Nicht-EU-Ländern verboten. Babynahrung bis 2 kg ist ausgenommen: ungeöffnet, Markenware, ohne Kühlung haltbar.",
+     "en": "Banned from non-EU countries. Baby food up to 2 kg is exempt: unopened, branded, no refrigeration needed.",
+     "zh-TW": "非歐盟國家的乳製品禁止入境。嬰兒食品2公斤以內除外，須為未開封、免冷藏的品牌商品。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Gefälschte Markenware",
+     "en": "Counterfeit goods",
+     "zh-TW": "仿冒品"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Wird beschlagnahmt, auch wenn sie nur für dich ist.",
+     "en": "Confiscated, even for personal use.",
+     "zh-TW": "即使自用也會被沒收。"
+    }
+   },
+   {
+    "name": {
+     "de": "Pflanzen, frisches Obst",
+     "en": "Plants, fresh fruit",
+     "zh-TW": "植物、新鮮水果"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Nur mit Pflanzengesundheitszeugnis. Ausnahmen: Bananen, Ananas, Kokosnüsse, Datteln und Durian. Ja, wirklich, Durian.",
+     "en": "Only with a phytosanitary certificate. Exceptions: bananas, pineapples, coconuts, dates and durian. Yes, really, durian.",
+     "zh-TW": "需植物檢疫證明，例外：香蕉、鳳梨、椰子、椰棗和榴槤。對，真的是榴槤。"
+    },
+    "src": "https://www.douane.gouv.fr/en/actualites/traveling-abroad-what-food-can-you-carry-your-suitcase",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Honig, Eier",
+     "en": "Honey, eggs",
+     "zh-TW": "蜂蜜、蛋"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Bis 2 kg pro Person.",
+     "en": "Up to 2 kg per person.",
+     "zh-TW": "每人2公斤以內。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Fisch",
+     "en": "Fish",
+     "zh-TW": "魚類"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Bis 20 kg, frischer Fisch nur ausgenommen.",
+     "en": "Up to 20 kg; fresh fish must be gutted.",
+     "zh-TW": "20公斤以內，鮮魚須去除內臟。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Bargeld ab € 10.000",
+     "en": "Cash from €10,000",
+     "zh-TW": "現金1萬歐元以上"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Anmelden, sonst droht Beschlagnahme.",
+     "en": "Declare, or it may be confiscated.",
+     "zh-TW": "需申報，否則可能被沒收。"
+    }
+   },
+   {
+    "name": {
+     "de": "Waren bis € 430",
+     "en": "Goods up to €430",
+     "zh-TW": "商品430歐元以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Pro Person bei Anreise per Flugzeug oder Schiff. Sonst € 300. Unter 15 Jahren gilt in manchen Ländern € 150.",
+     "en": "Per person arriving by air or sea. Otherwise €300. Under 15, some countries allow only €150.",
+     "zh-TW": "搭機或搭船每人430歐元，其他方式300歐元；部分國家對15歲以下旅客僅150歐元。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Spirituosen bis 1 L",
+     "en": "Spirits up to 1 L",
+     "zh-TW": "烈酒1公升以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Ab 17 Jahren. Oder 2 L Sekt oder Likörwein. Dazu 4 L Wein und 16 L Bier.",
+     "en": "From age 17. Or 2 L of sparkling or fortified wine. Plus 4 L wine and 16 L beer.",
+     "zh-TW": "年滿17歲。或氣泡酒、加烈酒2公升，另加葡萄酒4公升、啤酒16公升。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Zigaretten bis 200 Stück",
+     "en": "Cigarettes up to 200",
+     "zh-TW": "香菸200支以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Ab 17 Jahren. Estland und Rumänien erlauben nur 40. Auf dem Land- und Seeweg gilt das auch in einigen anderen Ländern.",
+     "en": "From age 17. Estonia and Romania allow only 40. By land or sea the lower limit applies in some other countries too.",
+     "zh-TW": "年滿17歲。愛沙尼亞和羅馬尼亞只允許40支；經陸路或海路入境時，部分其他國家也適用較低限額。"
+    },
+    "src": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Tee, Ananaskuchen",
+     "en": "Tea, pineapple cake",
+     "zh-TW": "茶葉、鳳梨酥"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Tee ist unkritisch. Ananaskuchen enthält oft Butter oder Milchpulver. Zutaten prüfen und im Zweifel melden.",
+     "en": "Tea is fine. Pineapple cake often contains butter or milk powder. Check the ingredients and declare if unsure.",
+     "zh-TW": "茶葉沒問題。鳳梨酥常含奶油或奶粉，請先看成分，不確定就申報。"
+    }
+   }
+  ],
+  "jp": [
+   {
+    "name": {
+     "de": "Fleisch, Wurst, Schinken, Jerky",
+     "en": "Meat, sausage, ham, jerky",
+     "zh-TW": "肉類、香腸、火腿、肉乾"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Ohne amtliches Veterinärzeugnis verboten, auch gekocht, vakuumverpackt oder aus dem Duty-free. Bis zu 3 Jahre Haft oder 3 Mio. Yen Strafe.",
+     "en": "Banned without an official inspection certificate, even cooked, vacuum-packed or from duty-free. Up to 3 years in prison or a 3 million yen fine.",
+     "zh-TW": "沒有官方檢疫證明禁止攜帶，熟食、真空包裝、免稅店購買的也一樣。最高可處3年徒刑或300萬日圓罰款。"
+    },
+    "src": "https://www.maff.go.jp/aqs/english/product/import.html",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Bordessen",
+     "en": "In-flight meal",
+     "zh-TW": "機上餐點"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Darf nicht mit von Bord.",
+     "en": "May not leave the plane.",
+     "zh-TW": "不可帶下飛機。"
+    },
+    "src": "https://www.maff.go.jp/aqs/pdf/airplane_en.pdf",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Obst, Gemüse, Schnittblumen",
+     "en": "Fruit, vegetables, cut flowers",
+     "zh-TW": "水果、蔬菜、切花"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Ohne Pflanzenschutz-Kontrolle verboten. Auch hier bis zu 3 Jahre Haft oder 3 Mio. Yen.",
+     "en": "Banned without plant quarantine inspection. Again up to 3 years in prison or 3 million yen.",
+     "zh-TW": "未經植物檢疫禁止攜帶，同樣最高可處3年徒刑或300萬日圓罰款。"
+    },
+    "src": "https://www.maff.go.jp/pps/j/introduction/english.html",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Gefälschte Markenware",
+     "en": "Counterfeit goods",
+     "zh-TW": "仿冒品"
+    },
+    "light": "r",
+    "detail": {
+     "de": "Ware, die Markenrechte verletzt, ist verboten.",
+     "en": "Goods that infringe intellectual property are prohibited.",
+     "zh-TW": "侵害智慧財產權的商品禁止入境。"
+    },
+    "src": "https://www.customs.go.jp/english/summary/passenger.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Medikamente",
+     "en": "Medicines",
+     "zh-TW": "藥品"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Etwa 2 Monatsvorräte für den Eigenbedarf. Betäubungs- und Aufputschmittel sind verboten. Bei Rezeptpflichtigem vorher beim Gesundheitsministerium nachfragen.",
+     "en": "About a 2-month supply for personal use. Narcotics and stimulants are banned. For prescription drugs, ask the health ministry first.",
+     "zh-TW": "自用約2個月份量。麻醉藥品與興奮劑禁止攜帶；處方藥請先向日本厚生勞動省確認。"
+    },
+    "src": "https://www.customs.go.jp/english/summary/passenger.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Bargeld über 1 Mio. Yen",
+     "en": "Cash over 1 million yen",
+     "zh-TW": "現金超過100萬日圓"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Melden. Fremdwährung und Schecks zählen mit.",
+     "en": "Declare. Foreign currency and cheques count too.",
+     "zh-TW": "需申報，外幣與支票也計算在內。"
+    },
+    "src": "https://www.customs.go.jp/english/summary/passenger.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Gold",
+     "en": "Gold",
+     "zh-TW": "黃金"
+    },
+    "light": "y",
+    "detail": {
+     "de": "Immer angeben, egal wie viel.",
+     "en": "Always declare it, whatever the amount.",
+     "zh-TW": "無論數量多少都要申報。"
+    },
+    "src": "https://www.customs.go.jp/english/summary/passenger.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Alkohol bis 3 Flaschen",
+     "en": "Alcohol up to 3 bottles",
+     "zh-TW": "酒類3瓶以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Je etwa 760 ml. Ab 20 Jahren.",
+     "en": "About 760 ml each. From age 20.",
+     "zh-TW": "每瓶約760毫升，年滿20歲。"
+    },
+    "src": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7104-2_e.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Zigaretten bis 200 Stück",
+     "en": "Cigarettes up to 200",
+     "zh-TW": "香菸200支以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Oder 10 Packungen Tabak-Sticks oder 50 Zigarren. Ab 20 Jahren.",
+     "en": "Or 10 packs of heated tobacco or 50 cigars. From age 20.",
+     "zh-TW": "或加熱菸10包，或雪茄50支，年滿20歲。"
+    },
+    "src": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7104-2_e.htm",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": {
+     "de": "Einkäufe und Geschenke bis 200.000 Yen",
+     "en": "Shopping and gifts up to 200,000 yen",
+     "zh-TW": "購物與禮品20萬日圓以內"
+    },
+    "light": "g",
+    "detail": {
+     "de": "Gesamtwert pro Person. Artikel unter 10.000 Yen zählen nicht mit.",
+     "en": "Total value per person. Items under 10,000 yen don't count.",
+     "zh-TW": "每人總值；單項未滿1萬日圓者不計入。"
+    },
+    "src": "https://www.customs.go.jp/english/summary/passenger.htm",
+    "checked": "2027-01-02"
+   }
+  ]
+ },
+ "demos": [
+  {
+   "name": {
+    "de": "Salami",
+    "en": "Salami",
+    "zh-TW": "義式臘腸"
+   },
+   "text": "Schweinefleisch, Speck, Nitritpökelsalz, Gewürze"
+  },
+  {
+   "name": {
+    "de": "Gummibärchen",
+    "en": "Gummy bears",
+    "zh-TW": "小熊軟糖"
+   },
+   "text": "Glukosesirup, Zucker, Gelatine, Dextrose, Fruchtsaft"
+  },
+  {
+   "name": {
+    "de": "Waffelschnitten",
+    "en": "Wafers",
+    "zh-TW": "威化餅"
+   },
+   "text": "Zucker, Weizenmehl, Kokosfett, Haselnüsse, Kakao, Magermilchpulver"
+  },
+  {
+   "name": {
+    "de": "Ananaskuchen",
+    "en": "Pineapple cake",
+    "zh-TW": "鳳梨酥"
+   },
+   "text": "麵粉, 奶油, 糖, 鳳梨餡, 蛋"
+  }
+ ],
+ "days": {
+  "de": [
+   "So",
+   "Mo",
+   "Di",
+   "Mi",
+   "Do",
+   "Fr",
+   "Sa"
+  ],
+  "en": [
+   "Sun",
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "zh-TW": [
+   "日",
+   "一",
+   "二",
+   "三",
+   "四",
+   "五",
+   "六"
+  ]
+ },
+ "cityOrder": [
+  "taipei",
+  "newTaipei",
+  "taoyuan",
+  "taichung",
+  "tainan",
+  "kaohsiung"
+ ],
+ "links": {
+  "privacy": "https://falkowagner.com/borderbin/#privacy",
+  "support": "https://falkowagner.com/borderbin/",
+  "license": "https://data.gov.tw/license",
+  "off": "https://world.openfoodfacts.org",
+  "email": "falko@falkowagner.com",
+  "content": "https://falkowagner.com/borderbin/content.json"
+ },
+ "destinations": [
+  {
+   "id": "tw",
+   "flag": "🇹🇼",
+   "free": true,
+   "name": {
+    "de": "Taiwan",
+    "en": "Taiwan",
+    "zh-TW": "臺灣"
+   },
+   "authority": "https://web.customs.gov.tw/"
+  },
+  {
+   "id": "jp",
+   "flag": "🇯🇵",
+   "free": false,
+   "name": {
+    "de": "Japan",
+    "en": "Japan",
+    "zh-TW": "日本"
+   },
+   "authority": "https://www.customs.go.jp/english/"
+  },
+  {
+   "id": "eu",
+   "flag": "🇪🇺",
+   "free": false,
+   "name": {
+    "de": "EU",
+    "en": "EU",
+    "zh-TW": "歐盟"
+   },
+   "authority": "https://europa.eu/youreurope/citizens/travel/carry/index_en.htm"
+  }
+ ],
+ "scan": {
+  "ignore": [
+   "fruchtfleisch",
+   "kokosfleisch",
+   "fleischlos",
+   "ohne fleisch",
+   "coconut meat",
+   "meatless",
+   "meat-free",
+   "meat free",
+   "lemon rind",
+   "orange rind",
+   "citrus rind",
+   "肉桂",
+   "肉豆蔻",
+   "果肉",
+   "椰肉",
+   "turkey tail",
+   "kakaobutter",
+   "cocoa butter",
+   "shea butter",
+   "sheabutter",
+   "erdnussbutter",
+   "peanut butter",
+   "beurre de cacao",
+   "kokosmilch",
+   "coconut milk",
+   "cream of tartar",
+   "豆乳",
+   "豆奶",
+   "椰奶",
+   "可可脂",
+   "乳化",
+   "乳酸"
+  ],
+  "rules": {
+   "tw": [
+    {
+     "light": "r",
+     "label": "pork",
+     "words": [
+      "schwein",
+      "speck",
+      "schinken",
+      "salami",
+      "schmalz",
+      "mortadella",
+      "prosciutto",
+      "pancetta",
+      "chorizo",
+      "pork",
+      "bacon",
+      "gammon",
+      "pepperoni",
+      "cerdo",
+      "jamón",
+      "jamon",
+      "tocino",
+      "jambon",
+      "lardon",
+      "saucisson",
+      "maiale",
+      "suino",
+      "porco",
+      "toucinho",
+      "varken",
+      "豬",
+      "猪",
+      "火腿",
+      "培根",
+      "臘肉",
+      "腊肉",
+      "香腸",
+      "香肠",
+      "臘腸",
+      "豚",
+      "ポーク",
+      "ハム",
+      "ベーコン",
+      "ソーセージ",
+      "돼지",
+      "돈육",
+      "햄",
+      "베이컨",
+      "소시지",
+      "thịt heo",
+      "thịt lợn",
+      "หมู"
+     ],
+     "whole": [
+      "ham",
+      "hams",
+      "lard",
+      "porc",
+      "porcine",
+      "pig"
+     ]
+    },
+    {
+     "light": "r",
+     "label": "meat",
+     "words": [
+      "fleisch",
+      "wurst",
+      "huhn",
+      "hühner",
+      "hähnchen",
+      "rinder",
+      "truthahn",
+      "beef",
+      "chicken",
+      "turkey",
+      "meat",
+      "sausage",
+      "jerky",
+      "mutton",
+      "venison",
+      "carne",
+      "pollo",
+      "viande",
+      "boeuf",
+      "bœuf",
+      "poulet",
+      "manzo",
+      "肉",
+      "ビーフ",
+      "チキン",
+      "소고기",
+      "쇠고기",
+      "닭고기",
+      "thịt",
+      "เนื้อวัว",
+      "เนื้อไก่"
+     ],
+     "whole": [
+      "rind",
+      "pute",
+      "ente",
+      "lamm",
+      "lamb",
+      "duck",
+      "veal",
+      "vlees"
+     ]
+    },
+    {
+     "light": "y",
+     "label": "gelatin",
+     "words": [
+      "gelatin",
+      "gélatine",
+      "明膠",
+      "明胶",
+      "吉利丁",
+      "ゼラチン",
+      "젤라틴"
+     ],
+     "whole": []
+    }
+   ],
+   "jp": [
+    {
+     "light": "r",
+     "label": "meat",
+     "words": [
+      "schwein",
+      "speck",
+      "schinken",
+      "salami",
+      "schmalz",
+      "mortadella",
+      "prosciutto",
+      "pancetta",
+      "chorizo",
+      "pork",
+      "bacon",
+      "gammon",
+      "pepperoni",
+      "cerdo",
+      "jamón",
+      "jamon",
+      "tocino",
+      "jambon",
+      "lardon",
+      "saucisson",
+      "maiale",
+      "suino",
+      "porco",
+      "toucinho",
+      "varken",
+      "豬",
+      "猪",
+      "火腿",
+      "培根",
+      "臘肉",
+      "腊肉",
+      "香腸",
+      "香肠",
+      "臘腸",
+      "豚",
+      "ポーク",
+      "ハム",
+      "ベーコン",
+      "ソーセージ",
+      "돼지",
+      "돈육",
+      "햄",
+      "베이컨",
+      "소시지",
+      "thịt heo",
+      "thịt lợn",
+      "หมู",
+      "fleisch",
+      "wurst",
+      "huhn",
+      "hühner",
+      "hähnchen",
+      "rinder",
+      "truthahn",
+      "beef",
+      "chicken",
+      "turkey",
+      "meat",
+      "sausage",
+      "jerky",
+      "mutton",
+      "venison",
+      "carne",
+      "pollo",
+      "viande",
+      "boeuf",
+      "bœuf",
+      "poulet",
+      "manzo",
+      "肉",
+      "ビーフ",
+      "チキン",
+      "소고기",
+      "쇠고기",
+      "닭고기",
+      "thịt",
+      "เนื้อวัว",
+      "เนื้อไก่"
+     ],
+     "whole": [
+      "ham",
+      "hams",
+      "lard",
+      "porc",
+      "porcine",
+      "pig",
+      "rind",
+      "pute",
+      "ente",
+      "lamm",
+      "lamb",
+      "duck",
+      "veal",
+      "vlees"
+     ]
+    },
+    {
+     "light": "y",
+     "label": "gelatin",
+     "words": [
+      "gelatin",
+      "gélatine",
+      "明膠",
+      "明胶",
+      "吉利丁",
+      "ゼラチン",
+      "젤라틴"
+     ],
+     "whole": []
+    }
+   ],
+   "eu": [
+    {
+     "light": "r",
+     "label": "meat",
+     "words": [
+      "schwein",
+      "speck",
+      "schinken",
+      "salami",
+      "schmalz",
+      "mortadella",
+      "prosciutto",
+      "pancetta",
+      "chorizo",
+      "pork",
+      "bacon",
+      "gammon",
+      "pepperoni",
+      "cerdo",
+      "jamón",
+      "jamon",
+      "tocino",
+      "jambon",
+      "lardon",
+      "saucisson",
+      "maiale",
+      "suino",
+      "porco",
+      "toucinho",
+      "varken",
+      "豬",
+      "猪",
+      "火腿",
+      "培根",
+      "臘肉",
+      "腊肉",
+      "香腸",
+      "香肠",
+      "臘腸",
+      "豚",
+      "ポーク",
+      "ハム",
+      "ベーコン",
+      "ソーセージ",
+      "돼지",
+      "돈육",
+      "햄",
+      "베이컨",
+      "소시지",
+      "thịt heo",
+      "thịt lợn",
+      "หมู",
+      "fleisch",
+      "wurst",
+      "huhn",
+      "hühner",
+      "hähnchen",
+      "rinder",
+      "truthahn",
+      "beef",
+      "chicken",
+      "turkey",
+      "meat",
+      "sausage",
+      "jerky",
+      "mutton",
+      "venison",
+      "carne",
+      "pollo",
+      "viande",
+      "boeuf",
+      "bœuf",
+      "poulet",
+      "manzo",
+      "肉",
+      "ビーフ",
+      "チキン",
+      "소고기",
+      "쇠고기",
+      "닭고기",
+      "thịt",
+      "เนื้อวัว",
+      "เนื้อไก่"
+     ],
+     "whole": [
+      "ham",
+      "hams",
+      "lard",
+      "porc",
+      "porcine",
+      "pig",
+      "rind",
+      "pute",
+      "ente",
+      "lamm",
+      "lamb",
+      "duck",
+      "veal",
+      "vlees"
+     ]
+    },
+    {
+     "light": "y",
+     "label": "milk",
+     "words": [
+      "milch",
+      "milk",
+      "käse",
+      "cheese",
+      "butter",
+      "molke",
+      "whey",
+      "sahne",
+      "cream",
+      "casein",
+      "lactose",
+      "laktose",
+      "lait",
+      "fromage",
+      "leche",
+      "queso",
+      "formaggio",
+      "奶",
+      "乳",
+      "起司",
+      "ミルク",
+      "バター",
+      "チーズ",
+      "우유",
+      "버터",
+      "치즈"
+     ],
+     "whole": []
+    },
+    {
+     "light": "y",
+     "label": "gelatin",
+     "words": [
+      "gelatin",
+      "gélatine",
+      "明膠",
+      "明胶",
+      "吉利丁",
+      "ゼラチン",
+      "젤라틴"
+     ],
+     "whole": []
+    }
+   ]
+  }
+ }
+}
